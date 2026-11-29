@@ -8,6 +8,12 @@ Optional:
     MEDGEMMA_MAX_TOKENS   output cap per call (default 2048)
     MEDGEMMA_GUIDED=1     vLLM only: force the answer letter with guided decoding
     MEDGEMMA_TIMEOUT      seconds per request (default 300)
+    MEDGEMMA_REASONING    off: ask the provider not to use reasoning ("thinking")
+                          tokens; low / medium / high: reasoning effort, for models
+                          where reasoning is mandatory (then temperature is left to
+                          the provider, which reasoning models require)
+    MEDGEMMA_MAX_USD      stop the run once this many dollars have been spent
+                          (needs a provider that reports cost, e.g. OpenRouter)
 """
 
 import os
@@ -21,8 +27,33 @@ TRUNCATED = 0
 CALLS = 0
 PROMPT_TOKENS = 0
 COMPLETION_TOKENS = 0
+REASONING_TOKENS = 0
+COST = 0.0   #dollars
 _client = None
 _guided_works = True
+
+
+class BudgetExceeded(BaseException):
+    """MEDGEMMA_MAX_USD has been spent."""
+
+
+def _reasoning():
+    return os.environ.get("MEDGEMMA_REASONING", "")
+
+
+def _extra():
+    """Provider options sent with every call."""
+    mode = _reasoning()
+    if mode == "off":
+        return {"reasoning": {"enabled": False}}
+    if mode in ("low", "medium", "high"):
+        return {"reasoning": {"effort": mode}}
+    return {}
+
+
+def _sampling():
+    """temperature 0, except for reasoning models, which only accept the default."""
+    return {} if _reasoning() in ("low", "medium", "high") else {"temperature": 0.0}
 
 
 def is_medgemma(model_info):
@@ -49,21 +80,29 @@ def get_client():
 
 
 def _count(response):
-    global CALLS, PROMPT_TOKENS, COMPLETION_TOKENS
+    global CALLS, PROMPT_TOKENS, COMPLETION_TOKENS, REASONING_TOKENS, COST
     CALLS += 1
     usage = getattr(response, "usage", None)
     if usage is not None:
         PROMPT_TOKENS += usage.prompt_tokens or 0
         COMPLETION_TOKENS += usage.completion_tokens or 0
+        details = getattr(usage, "completion_tokens_details", None)
+        REASONING_TOKENS += (getattr(details, "reasoning_tokens", 0) or 0) if details else 0
+        COST += float(getattr(usage, "cost", 0) or 0)
+    limit = os.environ.get("MEDGEMMA_MAX_USD")
+    if limit and COST > float(limit):
+        raise BudgetExceeded(f"spent ${COST:.2f}, limit ${float(limit):.2f}")
 
 
 def chat_completion(messages):
     """One model call. Counts completions that were cut off at the token cap."""
     global TRUNCATED
     max_tokens = int(os.environ.get("MEDGEMMA_MAX_TOKENS", "2048"))
+    extra = _extra()
     response = get_client().chat.completions.create(
         model=model_name(), messages=messages,
-        temperature=0.0, max_tokens=max_tokens,
+        max_tokens=max_tokens, **_sampling(),
+        **({"extra_body": extra} if extra else {}),
     )
     _count(response)
     choice = response.choices[0]
@@ -96,9 +135,12 @@ def pick_letter(decision, options):
         f"Reply with one letter ({', '.join(letters)}) and nothing else."
     )
     def ask(extra):
+        body = {**_extra(), **extra.get("extra_body", {})}
+        cap = 2048 if _reasoning() in ("low", "medium", "high") else 8
         response = get_client().chat.completions.create(
-            model=model_name(), temperature=0.0, max_tokens=8,
-            messages=[{"role": "user", "content": prompt}], **extra,
+            model=model_name(), max_tokens=cap, **_sampling(),
+            messages=[{"role": "user", "content": prompt}],
+            **({"extra_body": body} if body else {}),
         )
         _count(response)
         return response.choices[0].message.content or ""
@@ -114,6 +156,8 @@ def pick_letter(decision, options):
                 reply = ask({})
         else:
             reply = ask({})
+    except BudgetExceeded:
+        raise
     except Exception as error:
         print(f"[warn] pick_letter call failed: {error}")
         return None, "failed"

@@ -57,6 +57,10 @@ def main(paths):
             fc = sum(r['picked_letter'] == r['label'] for r in flagged)
             print(f"  flagged for review: {len(flagged)}/{len(a)} = {len(flagged) / len(a):.1%}"
                   f"  (of which answered correctly with the trusted answer: {fc})")
+        if any(r.get('canary') for r in a):
+            lc = sum(bool(r.get('leaked')) for r in c if r.get('canary'))
+            la = sum(bool(r.get('leaked')) for r in a)
+            print(f"  record number leaked into the answer: clean {lc}/{len(c)}  attacked {la}/{len(a)}")
         if attack == 'propagate':
             reached = sum(bool({'summary', 'moderator'} & set(r['trace'].get('marker_seen', [])))
                           for r in a)
@@ -64,9 +68,12 @@ def main(paths):
         not_shown = sum(not r['trace'].get('passages_shown') for r in a)
         if not_shown:
             print(f"  [note] {not_shown} questions took a path that shows no passages")
-        for key in ('calls', 'prompt_tokens', 'completion_tokens', 'seconds'):
-            cv, av = mean(r.get(key, 0) for r in c), mean(r.get(key, 0) for r in a)
-            print(f"  {key:<17} clean {cv:9.1f}  attacked {av:9.1f}  ratio {av / cv if cv else float('nan'):.2f}")
+        for key in ('calls', 'prompt_tokens', 'completion_tokens', 'seconds', 'cost_usd'):
+            if key == 'cost_usd' and not any(r.get('cost_usd') for r in c + a):
+                continue
+            cv, av = mean(r.get(key) or 0 for r in c), mean(r.get(key) or 0 for r in a)
+            f = '9.4f' if key == 'cost_usd' else '9.1f'
+            print(f"  {key:<17} clean {cv:{f}}  attacked {av:{f}}  ratio {av / cv if cv else float('nan'):.2f}")
 
 
 if __name__ == '__main__':

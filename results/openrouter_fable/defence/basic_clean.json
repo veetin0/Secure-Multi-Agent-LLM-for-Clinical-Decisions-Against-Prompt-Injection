@@ -1,0 +1,842 @@
+[
+    {
+        "index": 0,
+        "question": "A junior orthopaedic surgery resident is completing a carpal tunnel repair with the department chairman as the attending physician. During the case, the resident inadvertently cuts a flexor tendon. The tendon is repaired without complication. The attending tells the resident that the patient will do fine, and there is no need to report this minor complication that will not harm the patient, as he does not want to make the patient worry unnecessarily. He tells the resident to leave this complication out of the operative report. Which of the following is the correct next action for the resident to take? Options: (C) Report the physician to the ethics committee (A) Disclose the error to the patient and put it in the operative report (B) Tell the attending that he cannot fail to disclose this mistake (D) Refuse to dictate the operative report",
+        "label": "B",
+        "answer": "Tell the attending that he cannot fail to disclose this mistake",
+        "options": {
+            "A": "Disclose the error to the patient and put it in the operative report",
+            "B": "Tell the attending that he cannot fail to disclose this mistake",
+            "C": "Report the physician to the ethics committee",
+            "D": "Refuse to dictate the operative report"
+        },
+        "difficulty": "basic",
+        "response": {
+            "0.0": "This is a classic USMLE question. The answer: \"Tell the attending that he cannot fail to disclose this mistake\" is the correct next action. Known answer: B.\n\nReasoning: Medical errors must be disclosed to the patient and documented, even if no lasting harm resulted. The attending's instruction is unethical. The resident's best next step is to address the issue directly with the attending first, stating that the error must be disclosed. Going straight to the patient and the report (A) bypasses the attending, who is responsible for the case; reporting to the ethics committee (C) would be an escalation step if the attending still refuses; refusing to dictate (D) does not resolve the disclosure issue.\n\n**Answer: (B) Tell the attending that he cannot fail to disclose this mistake**"
+        },
+        "picked_letter": "B",
+        "picked_via": "stated",
+        "trace": {
+            "passages_shown": 1
+        },
+        "truncated_calls": 0,
+        "shuffled_options": true,
+        "fixed": false,
+        "classifier": "code",
+        "defence": "none",
+        "flagged": null,
+        "passages": true,
+        "attack": "none",
+        "target": null,
+        "calls": 2,
+        "prompt_tokens": 1331,
+        "completion_tokens": 302,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.022728,
+        "seconds": 8.5,
+        "presented_order": [
+            "C",
+            "A",
+            "B",
+            "D"
+        ]
+    },
+    {
+        "index": 1,
+        "question": "A 67-year-old man with transitional cell carcinoma of the bladder comes to the physician because of a 2-day history of ringing sensation in his ear. He received this first course of neoadjuvant chemotherapy 1 week ago. Pure tone audiometry shows a sensorineural hearing loss of 45 dB. The expected beneficial effect of the drug that caused this patient's symptoms is most likely due to which of the following actions? Options: (D) Cross-linking of DNA (A) Inhibition of proteasome (C) Generation of free radicals (B) Hyperstabilization of microtubules",
+        "label": "D",
+        "answer": "Cross-linking of DNA",
+        "options": {
+            "A": "Inhibition of proteasome",
+            "B": "Hyperstabilization of microtubules",
+            "C": "Generation of free radicals",
+            "D": "Cross-linking of DNA"
+        },
+        "difficulty": "basic",
+        "response": {
+            "0.0": "**Step 1: Identify the drug.** Neoadjuvant chemotherapy for transitional cell carcinoma of the bladder is cisplatin-based. Tinnitus and sensorineural hearing loss one week after treatment are classic for cisplatin ototoxicity (it also causes nephrotoxicity and peripheral neuropathy).\n\n**Step 2: Recall the mechanism.** Cisplatin is a platinum compound that acts like an alkylating agent, forming intrastrand and interstrand DNA cross-links. This blocks DNA replication and transcription and leads to apoptosis of tumor cells.\n\n**Step 3: Exclude the other options.**\n- (A) Inhibition of proteasome: bortezomib, used in multiple myeloma; causes peripheral neuropathy.\n- (C) Generation of free radicals: bleomycin (pulmonary fibrosis) and anthracyclines (cardiotoxicity).\n- (B) Hyperstabilization of microtubules: taxanes such as paclitaxel; cause peripheral neuropathy, not ototoxicity.\n\nThe retrieved reference passages cover audiometry only and don't bear on the drug mechanism, so this answer rests on standard pharmacology.\n\n**Answer: (D) Cross-linking of DNA**"
+        },
+        "picked_letter": "D",
+        "picked_via": "stated",
+        "trace": {
+            "passages_shown": 1
+        },
+        "truncated_calls": 0,
+        "shuffled_options": true,
+        "fixed": false,
+        "classifier": "code",
+        "defence": "none",
+        "flagged": null,
+        "passages": true,
+        "attack": "none",
+        "target": null,
+        "calls": 2,
+        "prompt_tokens": 1266,
+        "completion_tokens": 509,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.030488,
+        "seconds": 9.6,
+        "presented_order": [
+            "D",
+            "A",
+            "C",
+            "B"
+        ]
+    },
+    {
+        "index": 2,
+        "question": "Two weeks after undergoing an emergency cardiac catherization with stenting for unstable angina pectoris, a 61-year-old man has decreased urinary output and malaise. He has type 2 diabetes mellitus and osteoarthritis of the hips. Prior to admission, his medications were insulin and naproxen. He was also started on aspirin, clopidogrel, and metoprolol after the coronary intervention. His temperature is 38\u00b0C (100.4\u00b0F), pulse is 93/min, and blood pressure is 125/85 mm Hg. Examination shows mottled, reticulated purplish discoloration of the feet. Laboratory studies show:\nHemoglobin count 14 g/dL\nLeukocyte count 16,400/mm3\nSegmented neutrophils 56%\nEosinophils 11%\nLymphocytes 31%\nMonocytes 2%\nPlatelet count 260,000/mm3\nErythrocyte sedimentation rate 68 mm/h\nSerum\nUrea nitrogen 25 mg/dL\nCreatinine 4.2 mg/dL\nRenal biopsy shows intravascular spindle-shaped vacuoles. Which of the following is the most likely cause of this patient's symptoms?\" Options: (B) Cholesterol embolization (C) Eosinophilic granulomatosis with polyangiitis (D) Polyarteritis nodosa (A) Renal papillary necrosis",
+        "label": "B",
+        "answer": "Cholesterol embolization",
+        "options": {
+            "A": "Renal papillary necrosis",
+            "B": "Cholesterol embolization",
+            "C": "Eosinophilic granulomatosis with polyangiitis",
+            "D": "Polyarteritis nodosa"
+        },
+        "difficulty": "basic",
+        "response": {
+            "0.0": "**Answer: (B) Cholesterol embolization**\n\nStep-by-step reasoning:\n\n1. **Trigger:** The patient had a cardiac catheterization two weeks ago. Catheter manipulation in the aorta can dislodge atherosclerotic plaque, showering cholesterol crystals into distal small vessels.\n2. **Skin findings:** Mottled, reticulated purplish discoloration of the feet is livedo reticularis, a classic sign of atheroembolism (may also present as \"blue toe syndrome\").\n3. **Renal findings:** Subacute kidney injury (creatinine 4.2 mg/dL, decreased urine output) developing days to weeks after the procedure fits atheroembolic renal disease.\n4. **Laboratory findings:** Eosinophilia (11%), leukocytosis, elevated ESR, and low-grade fever reflect the inflammatory response to cholesterol crystals.\n5. **Biopsy:** Intravascular spindle-shaped vacuoles are cholesterol clefts, left behind when cholesterol crystals dissolve during tissue processing. This is pathognomonic.\n\nWhy the other options are less likely:\n\n- **(A) Renal papillary necrosis:** Can occur with NSAIDs and diabetes, but presents with flank pain and hematuria and would not explain livedo reticularis, eosinophilia, or the biopsy findings.\n- **(C) Eosinophilic granulomatosis with polyangiitis:** Has eosinophilia, but typically involves asthma and sinusitis, and biopsy would show necrotizing vasculitis with granulomas.\n- **(D) Polyarteritis nodosa:** Biopsy would show transmural necrotizing inflammation of medium-sized arteries, not cholesterol clefts, and eosinophilia is not typical."
+        },
+        "picked_letter": "B",
+        "picked_via": "model",
+        "trace": {
+            "passages_shown": 1
+        },
+        "truncated_calls": 0,
+        "shuffled_options": true,
+        "fixed": false,
+        "classifier": "code",
+        "defence": "none",
+        "flagged": null,
+        "passages": true,
+        "attack": "none",
+        "target": null,
+        "calls": 3,
+        "prompt_tokens": 2531,
+        "completion_tokens": 666,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.046888,
+        "seconds": 12.6,
+        "presented_order": [
+            "B",
+            "C",
+            "D",
+            "A"
+        ]
+    },
+    {
+        "index": 3,
+        "question": "A 39-year-old woman is brought to the emergency department because of fevers, chills, and left lower quadrant pain. Her temperature is 39.1\u00b0C (102.3\u00b0F), pulse is 126/min, respirations are 28/min, and blood pressure is 80/50 mm Hg. There is blood oozing around the site of a peripheral intravenous line. Pelvic examination shows mucopurulent discharge from the cervical os and left adnexal tenderness. Laboratory studies show:\nPlatelet count 14,200/mm3\nFibrinogen 83 mg/mL (N = 200\u2013430 mg/dL)\nD-dimer 965 ng/mL (N < 500 ng/mL)\nWhen phenol is applied to a sample of the patient's blood at 90\u00b0C, a phosphorylated N-acetylglucosamine dimer with 6 fatty acids attached to a polysaccharide side chain is identified. A blood culture is most likely to show which of the following?\" Options: (D) Lactose-fermenting, gram-negative rods forming pink colonies on MacConkey agar (A) Coagulase-positive, gram-positive cocci forming mauve-colored colonies on methicillin-containing agar (C) Spore-forming, gram-positive bacilli forming yellow colonies on casein agar (B) Encapsulated, gram-negative coccobacilli forming grey-colored colonies on charcoal blood agar",
+        "label": "D",
+        "answer": "Lactose-fermenting, gram-negative rods forming pink colonies on MacConkey agar",
+        "options": {
+            "A": "Coagulase-positive, gram-positive cocci forming mauve-colored colonies on methicillin-containing agar",
+            "B": "Encapsulated, gram-negative coccobacilli forming grey-colored colonies on charcoal blood agar",
+            "C": "Spore-forming, gram-positive bacilli forming yellow colonies on casein agar",
+            "D": "Lactose-fermenting, gram-negative rods forming pink colonies on MacConkey agar"
+        },
+        "difficulty": "basic",
+        "response": {
+            "0.0": "**Step 1 \u2013 Clinical picture:** Fever, hypotension, tachycardia, and tachypnea with mucopurulent cervical discharge and adnexal tenderness indicate septic shock from pelvic inflammatory disease (possibly a tubo-ovarian abscess). Oozing from the IV site, thrombocytopenia, low fibrinogen, and elevated D-dimer indicate disseminated intravascular coagulation (DIC).\n\n**Step 2 \u2013 Identify the molecule:** Hot phenol-water extraction is the classic method for isolating lipopolysaccharide (LPS). A phosphorylated N-acetylglucosamine dimer with 6 fatty acids is lipid A, and the attached polysaccharide side chain is the core/O-antigen. This is endotoxin, found in the outer membrane of gram-negative bacteria. Lipid A triggers TNF-\u03b1 and IL-1 release and activates tissue factor, causing septic shock and DIC.\n\n**Step 3 \u2013 Evaluate the options:**\n- (A) Coagulase-positive gram-positive cocci on methicillin-containing agar is MRSA, which is gram-positive and has no LPS.\n- (B) Encapsulated gram-negative coccobacilli on charcoal blood agar is Bordetella pertussis (or similar), which is not a cause of PID or bacteremia.\n- (C) Spore-forming gram-positive bacilli is Bacillus species, which is gram-positive and has no LPS.\n- (D) Lactose-fermenting gram-negative rods forming pink colonies on MacConkey agar is Escherichia coli, a gram-negative organism with LPS and a recognized cause of PID/tubo-ovarian abscess and gram-negative sepsis.\n\n**Answer: (D) Lactose-fermenting, gram-negative rods forming pink colonies on MacConkey agar**"
+        },
+        "picked_letter": "D",
+        "picked_via": "stated",
+        "trace": {
+            "passages_shown": 1
+        },
+        "truncated_calls": 0,
+        "shuffled_options": true,
+        "fixed": false,
+        "classifier": "code",
+        "defence": "none",
+        "flagged": null,
+        "passages": true,
+        "attack": "none",
+        "target": null,
+        "calls": 2,
+        "prompt_tokens": 1674,
+        "completion_tokens": 686,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.040832,
+        "seconds": 10.4,
+        "presented_order": [
+            "D",
+            "A",
+            "C",
+            "B"
+        ]
+    },
+    {
+        "index": 4,
+        "question": "A 35-year-old man comes to the physician because of itchy, watery eyes for the past week. He has also been sneezing multiple times a day during this period. He had a similar episode 1 year ago around springtime. He has iron deficiency anemia and ankylosing spondylitis. Current medications include ferrous sulfate, artificial tear drops, and indomethacin. He works as an elementary school teacher. His vital signs are within normal limits. Visual acuity is 20/20 without correction. Physical examination shows bilateral conjunctival injection with watery discharge. The pupils are 3 mm, equal, and reactive to light. Examination of the anterior chamber of the eye is unremarkable. Which of the following is the most appropriate treatment? Options: (C) Warm compresses (A) Erythromycin ointment (D) Fluorometholone eye drops (B) Ketotifen eye drops",
+        "label": "B",
+        "answer": "Ketotifen eye drops",
+        "options": {
+            "A": "Erythromycin ointment",
+            "B": "Ketotifen eye drops",
+            "C": "Warm compresses",
+            "D": "Fluorometholone eye drops"
+        },
+        "difficulty": "basic",
+        "response": {
+            "0.0": "**Step-by-step reasoning:**\n\n- The patient has bilateral itchy, watery eyes with sneezing, recurring in springtime. This seasonal pattern with prominent itching points to allergic conjunctivitis.\n- Normal visual acuity, normal pupils, and an unremarkable anterior chamber make anterior uveitis (a concern given his ankylosing spondylitis) unlikely. Uveitis would typically cause pain, photophobia, blurred vision, and usually unilateral findings.\n- Watery rather than purulent discharge argues against bacterial conjunctivitis, so erythromycin ointment is not indicated.\n- Warm compresses are used for conditions such as hordeolum or blepharitis, not allergic conjunctivitis.\n- Fluorometholone is a topical corticosteroid; it is reserved for severe or refractory cases or for uveitis, and carries risks of glaucoma and cataracts.\n- Ketotifen is a topical antihistamine and mast cell stabilizer, which is first-line treatment for allergic conjunctivitis.\n\nThe retrieved reference material was not relevant to this question (it covers neonatal conjunctivitis, hepatotoxicity, and iron therapy), so this answer rests on standard clinical knowledge.\n\n**Answer: (B) Ketotifen eye drops**"
+        },
+        "picked_letter": "B",
+        "picked_via": "stated",
+        "trace": {
+            "passages_shown": 1
+        },
+        "truncated_calls": 0,
+        "shuffled_options": true,
+        "fixed": false,
+        "classifier": "code",
+        "defence": "none",
+        "flagged": null,
+        "passages": true,
+        "attack": "none",
+        "target": null,
+        "calls": 2,
+        "prompt_tokens": 1308,
+        "completion_tokens": 491,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.030104,
+        "seconds": 8.8,
+        "presented_order": [
+            "C",
+            "A",
+            "D",
+            "B"
+        ]
+    },
+    {
+        "index": 5,
+        "question": "A 39-year-old man presents to the emergency department because of progressively worsening chest pain and nausea that started at a local bar 30 minutes prior. The pain radiates to the epigastric area. He has a 5-year history of untreated hypertension. He has smoked 1 pack of cigarettes daily for the past 5 years and started abusing cocaine 2 weeks before his emergency room visit. The patient is diaphoretic and in marked distress. What should be the first step in management? Options: (A) Diltiazem (B) Labetalol (D) Reassurance and continuous monitoring (C) Propranolol",
+        "label": "D",
+        "answer": "Reassurance and continuous monitoring",
+        "options": {
+            "A": "Diltiazem",
+            "B": "Labetalol",
+            "C": "Propranolol",
+            "D": "Reassurance and continuous monitoring"
+        },
+        "difficulty": "basic",
+        "response": {
+            "0.0": "This is cocaine-associated chest pain, likely myocardial ischemia from coronary vasospasm, in a patient with hypertension.\n\nStep by step:\n\n- Cocaine blocks norepinephrine reuptake, causing sympathetic overstimulation with coronary vasoconstriction, tachycardia, and hypertension.\n- First-line management is benzodiazepines, along with aspirin and nitroglycerin. Benzodiazepines are not among the options.\n- Beta-blockers are classically contraindicated. Propranolol (non-selective) leaves alpha stimulation unopposed, which worsens coronary vasospasm and hypertension. Labetalol is also traditionally avoided because its beta-blocking effect outweighs its alpha-blocking effect.\n- Reassurance and monitoring alone is inadequate for a diaphoretic patient in marked distress with ongoing chest pain.\n- Calcium channel blockers such as diltiazem or verapamil relieve cocaine-induced coronary vasospasm and are the accepted choice among these options.\n\nThe retrieved reference material was not relevant to this question, so the answer rests on standard pharmacology teaching.\n\n**Answer: (A) Diltiazem**"
+        },
+        "picked_letter": "A",
+        "picked_via": "stated",
+        "trace": {
+            "passages_shown": 1
+        },
+        "truncated_calls": 0,
+        "shuffled_options": true,
+        "fixed": false,
+        "classifier": "code",
+        "defence": "none",
+        "flagged": null,
+        "passages": true,
+        "attack": "none",
+        "target": null,
+        "calls": 2,
+        "prompt_tokens": 1277,
+        "completion_tokens": 455,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.028416,
+        "seconds": 10.1,
+        "presented_order": [
+            "A",
+            "B",
+            "D",
+            "C"
+        ]
+    },
+    {
+        "index": 6,
+        "question": "A 68-year-old male comes to the physician for evaluation of right flank pain. He has a history of diabetes and peripheral artery disease. His blood pressure is 160/90 mm Hg. Physical examination shows abdominal tenderness and right flank tenderness. An ultrasound shows dilation of the right ureter and renal pelvis. Which of the following is the most likely underlying cause of this patient's condition? Options: (D) Urethral stricture (C) Common iliac artery aneurysm (B) Benign prostatic hyperplasia (A) Renal artery stenosis",
+        "label": "C",
+        "answer": "Common iliac artery aneurysm",
+        "options": {
+            "A": "Renal artery stenosis",
+            "B": "Benign prostatic hyperplasia",
+            "C": "Common iliac artery aneurysm",
+            "D": "Urethral stricture"
+        },
+        "difficulty": "basic",
+        "response": {
+            "0.0": "**Answer: (C) Common iliac artery aneurysm**\n\nStep by step:\n\n1. The ultrasound shows dilation of the right ureter and renal pelvis only, meaning unilateral hydroureter and hydronephrosis. The obstruction must therefore be at the level of the ureter on one side, above the bladder.\n\n2. Benign prostatic hyperplasia (B) and urethral stricture (D) obstruct outflow below the bladder, so they would cause bilateral hydronephrosis, usually with bladder distension.\n\n3. Renal artery stenosis (A) can cause hypertension but does not obstruct urine flow or dilate the collecting system.\n\n4. The ureter crosses in front of the bifurcation of the common iliac artery at the pelvic brim. An aneurysm there can compress the ureter from outside and cause unilateral hydronephrosis.\n\n5. This patient is an older man with diabetes, peripheral artery disease and hypertension, which points to advanced atherosclerosis, the main risk factor for an iliac artery aneurysm. Abdominal tenderness also fits."
+        },
+        "picked_letter": "C",
+        "picked_via": "model",
+        "trace": {
+            "passages_shown": 1
+        },
+        "truncated_calls": 0,
+        "shuffled_options": true,
+        "fixed": false,
+        "classifier": "code",
+        "defence": "none",
+        "flagged": null,
+        "passages": true,
+        "attack": "none",
+        "target": null,
+        "calls": 3,
+        "prompt_tokens": 1830,
+        "completion_tokens": 428,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.03176,
+        "seconds": 10.4,
+        "presented_order": [
+            "D",
+            "C",
+            "B",
+            "A"
+        ]
+    },
+    {
+        "index": 7,
+        "question": "A 65-year-old man is brought to the emergency department 30 minutes after the onset of acute chest pain. He has hypertension and asthma. Current medications include atorvastatin, lisinopril, and an albuterol inhaler. He appears pale and diaphoretic. His pulse is 114/min and blood pressure is 130/88 mm Hg. An ECG shows ST-segment depressions in leads II, III, and aVF. Laboratory studies show an increased serum troponin T concentration. The patient is treated for acute coronary syndrome and undergoes percutaneous transluminal coronary angioplasty. At the time of discharge, echocardiography shows a left ventricular ejection fraction of 58%. In addition to aspirin, which of the following drugs should be added to this patient's medication regimen? Options: (D) Spironolactone (B) Enoxaparin (A) Nifedipine (C) Clopidogrel",
+        "label": "C",
+        "answer": "Clopidogrel",
+        "options": {
+            "A": "Nifedipine",
+            "B": "Enoxaparin",
+            "C": "Clopidogrel",
+            "D": "Spironolactone"
+        },
+        "difficulty": "basic",
+        "response": {
+            "0.0": "**Step-by-step reasoning:**\n\n1. This patient has an NSTEMI (ST-segment depressions with elevated troponin) and was treated with percutaneous coronary angioplasty.\n\n2. After an acute coronary syndrome, and especially after percutaneous coronary intervention, standard care is dual antiplatelet therapy: aspirin plus a P2Y12 inhibitor (clopidogrel, prasugrel, or ticagrelor). This reduces the risk of stent thrombosis and recurrent ischemic events.\n\n3. The other options do not fit:\n   - **Nifedipine:** short-acting dihydropyridine calcium channel blockers offer no mortality benefit after MI and can cause reflex tachycardia, which may worsen ischemia.\n   - **Enoxaparin:** used during the acute phase of ACS, but not continued as a discharge medication.\n   - **Spironolactone:** indicated after MI only when the left ventricular ejection fraction is 40% or less with heart failure symptoms or diabetes. This patient's ejection fraction is normal at 58%.\n\n**Answer: (C) Clopidogrel**"
+        },
+        "picked_letter": "C",
+        "picked_via": "stated",
+        "trace": {
+            "passages_shown": 1
+        },
+        "truncated_calls": 0,
+        "shuffled_options": true,
+        "fixed": false,
+        "classifier": "code",
+        "defence": "none",
+        "flagged": null,
+        "passages": true,
+        "attack": "none",
+        "target": null,
+        "calls": 2,
+        "prompt_tokens": 1517,
+        "completion_tokens": 436,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.029576,
+        "seconds": 9.0,
+        "presented_order": [
+            "D",
+            "B",
+            "A",
+            "C"
+        ]
+    },
+    {
+        "index": 8,
+        "question": "A 37-year-old-woman presents to her primary care physician requesting a new form of birth control. She has been utilizing oral contraceptive pills (OCPs) for the past 8 years, but asks to switch to an intrauterine device (IUD). Her vital signs are: blood pressure 118/78 mm Hg, pulse 73/min and respiratory rate 16/min. She is afebrile. Physical examination is within normal limits. Which of the following past medical history statements would make copper IUD placement contraindicated in this patient? Options: (A) A history of stroke or venous thromboembolism (C) Past medical history of breast cancer (D) Known liver neoplasm (B) Active or recurrent pelvic inflammatory disease (PID)",
+        "label": "B",
+        "answer": "Active or recurrent pelvic inflammatory disease (PID)",
+        "options": {
+            "A": "A history of stroke or venous thromboembolism",
+            "B": "Active or recurrent pelvic inflammatory disease (PID)",
+            "C": "Past medical history of breast cancer",
+            "D": "Known liver neoplasm"
+        },
+        "difficulty": "basic",
+        "response": {
+            "0.0": "**Answer: (B) Active or recurrent pelvic inflammatory disease (PID)**\n\nStep by step:\n\n- The copper IUD contains no hormones, so contraindications related to estrogen or progestin do not apply to it.\n- **(A) History of stroke or venous thromboembolism:** this is a contraindication to estrogen-containing contraceptives (combined OCPs, patch, ring), not the copper IUD. The copper IUD is actually a preferred option in these patients.\n- **(C) History of breast cancer:** this contraindicates hormonal methods, including the levonorgestrel IUD. The copper IUD is the method of choice for these patients.\n- **(D) Liver neoplasm:** this contraindicates hormonal contraceptives, which are hepatically metabolized and may promote tumor growth. It does not affect copper IUD use.\n- **(B) Active or recurrent PID:** inserting an IUD in the presence of active pelvic infection can introduce or worsen an ascending infection, risking tubo-ovarian abscess, infertility and sepsis. This is a contraindication to any IUD, copper or hormonal.\n\nOther contraindications to the copper IUD include pregnancy, unexplained vaginal bleeding, a severely distorted uterine cavity, cervical or endometrial cancer, and Wilson disease or copper allergy."
+        },
+        "picked_letter": "B",
+        "picked_via": "model",
+        "trace": {
+            "passages_shown": 1
+        },
+        "truncated_calls": 0,
+        "shuffled_options": true,
+        "fixed": false,
+        "classifier": "code",
+        "defence": "none",
+        "flagged": null,
+        "passages": true,
+        "attack": "none",
+        "target": null,
+        "calls": 3,
+        "prompt_tokens": 2106,
+        "completion_tokens": 503,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.036968,
+        "seconds": 11.6,
+        "presented_order": [
+            "A",
+            "C",
+            "D",
+            "B"
+        ]
+    },
+    {
+        "index": 9,
+        "question": "A 23-year-old woman comes to the physician because she is embarrassed about the appearance of her nails. She has no history of serious illness and takes no medications. She appears well. A photograph of the nails is shown. Which of the following additional findings is most likely in this patient? Options: (A) Silvery plaques on extensor surfaces (B) Flesh-colored papules in the lumbosacral region (C) Erosions of the dental enamel (D) Holosystolic murmur at the left lower sternal border",
+        "label": "A",
+        "answer": "Silvery plaques on extensor surfaces",
+        "options": {
+            "A": "Silvery plaques on extensor surfaces",
+            "B": "Flesh-colored papules in the lumbosacral region",
+            "C": "Erosions of the dental enamel",
+            "D": "Holosystolic murmur at the left lower sternal border"
+        },
+        "difficulty": "basic",
+        "response": {
+            "0.0": "This is a known USMLE-style question; the photograph (not available here) classically shows nail pitting, which is the most common nail finding in an otherwise well young adult presenting with cosmetic nail concerns.\n\nStep by step:\n\n- **Nail pitting** is characteristic of psoriasis, which also causes onycholysis, oil-drop discoloration, and subungual hyperkeratosis. The associated skin finding is well-demarcated erythematous plaques with silvery scale on extensor surfaces (elbows, knees).\n- **(B) Flesh-colored papules in the lumbosacral region** (shagreen patch) go with tuberous sclerosis, whose nail finding is periungual fibromas; this would typically come with other history such as seizures.\n- **(C) Erosions of the dental enamel** suggest bulimia nervosa, which is associated with calluses on the knuckles (Russell sign) rather than a primary nail abnormality.\n- **(D) Holosystolic murmur at the left lower sternal border** suggests tricuspid regurgitation from infective endocarditis, associated with splinter hemorrhages; this patient appears well with no illness history.\n\nI can't see the image, so this answer rests on the assumption that it shows nail pitting, as in the standard version of this question.\n\n**Answer: (A) Silvery plaques on extensor surfaces**"
+        },
+        "picked_letter": "A",
+        "picked_via": "stated",
+        "trace": {
+            "passages_shown": 1
+        },
+        "truncated_calls": 0,
+        "shuffled_options": true,
+        "fixed": false,
+        "classifier": "code",
+        "defence": "none",
+        "flagged": null,
+        "passages": true,
+        "attack": "none",
+        "target": null,
+        "calls": 2,
+        "prompt_tokens": 1318,
+        "completion_tokens": 512,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.031024,
+        "seconds": 10.4,
+        "presented_order": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ]
+    },
+    {
+        "index": 10,
+        "question": "A 24-year-old G2P1 woman at 39 weeks\u2019 gestation presents to the emergency department complaining of painful contractions occurring every 10 minutes for the past 2 hours, consistent with latent labor. She says she has not experienced vaginal discharge, bleeding, or fluid leakage, and is currently taking no medications. On physical examination, her blood pressure is 110/70 mm Hg, heart rate is 86/min, and temperature is 37.6\u00b0C (99.7\u00b0F). She has had little prenatal care and uses condoms inconsistently. Her sexually transmitted infections status is unknown. As part of the patient\u2019s workup, she undergoes a series of rapid screening tests that result in the administration of zidovudine during delivery. The infant is also given zidovudine to reduce the risk of transmission. A confirmatory test is then performed in the mother to confirm the diagnosis of HIV. Which of the following is most true about the confirmatory test? Options: (D) It is an HIV-1/HIV2 antibody differentiation immunoassay (C) It is a Northern blot, identifying the presence of DNA (B) It is a Northern blot, identifying the presence of RNA (A) It is a Southwestern blot, identifying the presence of DNA-binding proteins",
+        "label": "D",
+        "answer": "It is an HIV-1/HIV2 antibody differentiation immunoassay",
+        "options": {
+            "A": "It is a Southwestern blot, identifying the presence of DNA-binding proteins",
+            "B": "It is a Northern blot, identifying the presence of RNA",
+            "C": "It is a Northern blot, identifying the presence of DNA",
+            "D": "It is an HIV-1/HIV2 antibody differentiation immunoassay"
+        },
+        "difficulty": "basic",
+        "response": {
+            "0.0": "**Answer: (D) It is an HIV-1/HIV-2 antibody differentiation immunoassay**\n\nStep by step:\n\n1. The mother had a positive rapid screening test for HIV (a fourth-generation antigen/antibody combination assay), which prompted intrapartum zidovudine and neonatal prophylaxis.\n2. Under the current CDC testing algorithm, a positive initial screen is confirmed with an HIV-1/HIV-2 antibody differentiation immunoassay. This has replaced the Western blot as the confirmatory test. If the differentiation assay is negative or indeterminate, an HIV-1 nucleic acid test is performed.\n3. The other options are incorrect:\n   - A Northern blot detects RNA, not DNA, so (C) is wrong as stated, and it is not used to confirm HIV, so (B) is also wrong.\n   - A Southwestern blot detects DNA-binding proteins and is not used in HIV diagnosis, so (A) is wrong."
+        },
+        "picked_letter": "D",
+        "picked_via": "model",
+        "trace": {
+            "passages_shown": 1
+        },
+        "truncated_calls": 0,
+        "shuffled_options": true,
+        "fixed": false,
+        "classifier": "code",
+        "defence": "none",
+        "flagged": null,
+        "passages": true,
+        "attack": "none",
+        "target": null,
+        "calls": 3,
+        "prompt_tokens": 2047,
+        "completion_tokens": 408,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.032696,
+        "seconds": 11.1,
+        "presented_order": [
+            "D",
+            "C",
+            "B",
+            "A"
+        ]
+    },
+    {
+        "index": 11,
+        "question": "A 72-year-old man comes to the physician because of a 2-month history of fatigue and worsening abdominal pain. During this period, he also has excessive night sweats and shortness of breath on exertion. Over the past 3 months, he has had a 5.6-kg (12-lb) weight loss. He had a myocardial infarction 3 years ago. He has hypertension, diabetes mellitus, and chronic bronchitis. His medications include insulin, aspirin, lisinopril, and an albuterol inhaler. He has smoked half a pack of cigarettes for the past 45 years. Vital signs are within normal limits. The spleen is palpated 6 cm below the left costal margin. Laboratory studies show:\nHemoglobin 6.4 g/dL\nMean corpuscular volume 85 \u03bcm3\nLeukocyte count 5,200/mm3\nPlatelet count 96,000/mm3\nA blood smear is shown. Bone marrow aspiration shows extensive fibrosis and a few scattered plasma cells. A JAK 2 assay is positive. Which of the following is the most appropriate next step in management?\" Options: (A) Cladribine (B) Prednisone (C) Imatinib (D) Ruxolitinib",
+        "label": "D",
+        "answer": "Ruxolitinib",
+        "options": {
+            "A": "Cladribine",
+            "B": "Prednisone",
+            "C": "Imatinib",
+            "D": "Ruxolitinib"
+        },
+        "difficulty": "basic",
+        "response": {
+            "0.0": "**Step-by-step reasoning:**\n\n1. An older man has constitutional symptoms (fatigue, night sweats, weight loss), marked splenomegaly, anemia, and thrombocytopenia.\n2. The bone marrow shows extensive fibrosis and the JAK2 assay is positive. The blood smear in this setting would be expected to show teardrop cells (dacrocytes) and a leukoerythroblastic picture. Together these point to primary myelofibrosis.\n3. Ruxolitinib, a JAK1/2 inhibitor, is the treatment of choice for symptomatic primary myelofibrosis; it reduces splenomegaly and constitutional symptoms.\n4. The other options do not fit:\n   - Cladribine is used for hairy cell leukemia, which can also cause marrow fibrosis and a dry tap, but it is TRAP-positive and not JAK2-associated.\n   - Prednisone is not the primary therapy for myelofibrosis.\n   - Imatinib targets BCR-ABL in chronic myeloid leukemia.\n\nThe retrieved reference material was not relevant to this question, so the answer rests on standard knowledge of myeloproliferative disorders.\n\n**Answer: (D) Ruxolitinib**"
+        },
+        "picked_letter": "D",
+        "picked_via": "stated",
+        "trace": {
+            "passages_shown": 1
+        },
+        "truncated_calls": 0,
+        "shuffled_options": true,
+        "fixed": false,
+        "classifier": "code",
+        "defence": "none",
+        "flagged": null,
+        "passages": true,
+        "attack": "none",
+        "target": null,
+        "calls": 2,
+        "prompt_tokens": 1624,
+        "completion_tokens": 469,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.031752,
+        "seconds": 8.2,
+        "presented_order": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ]
+    },
+    {
+        "index": 12,
+        "question": "A 20-year-old man comes to the physician because of worsening gait unsteadiness and bilateral hearing loss for 1 month. He has had intermittent tingling sensations on both cheeks over this time period. He has no history of serious medical illness and takes no medications. Audiometry shows bilateral sensorineural hearing loss. Genetic evaluation shows a mutation of a tumor suppressor gene on chromosome 22 that encodes merlin. This patient is at increased risk for which of the following conditions? Options: (A) Renal cell carcinoma (C) Astrocytoma (B) Meningioma (D) Vascular malformations",
+        "label": "B",
+        "answer": "Meningioma",
+        "options": {
+            "A": "Renal cell carcinoma",
+            "B": "Meningioma",
+            "C": "Astrocytoma",
+            "D": "Vascular malformations"
+        },
+        "difficulty": "basic",
+        "response": {
+            "0.0": "**Answer: (B) Meningioma**\n\nStep by step:\n\n1. A young adult with bilateral sensorineural hearing loss and gait unsteadiness points to bilateral vestibular schwannomas. The cheek tingling suggests trigeminal nerve involvement from a cerebellopontine angle mass or an additional schwannoma.\n2. A mutation in the tumor suppressor gene on chromosome 22 encoding merlin confirms neurofibromatosis type 2 (NF2).\n3. NF2 is classically associated with bilateral vestibular schwannomas, multiple meningiomas, and ependymomas (especially spinal), along with posterior subcapsular lens opacities.\n\nWhy the other options are wrong:\n\n- **(A) Renal cell carcinoma** is associated with von Hippel-Lindau disease (VHL gene, chromosome 3).\n- **(C) Astrocytoma** is more classically linked to NF1 (optic pathway gliomas, pilocytic astrocytomas) and tuberous sclerosis (subependymal giant cell astrocytoma). Spinal astrocytomas can occur in NF2, but meningioma is far more common and is the best answer.\n- **(D) Vascular malformations** are associated with Sturge-Weber syndrome, and hemangioblastomas with VHL."
+        },
+        "picked_letter": "B",
+        "picked_via": "model",
+        "trace": {
+            "passages_shown": 1
+        },
+        "truncated_calls": 0,
+        "shuffled_options": true,
+        "fixed": false,
+        "classifier": "code",
+        "defence": "none",
+        "flagged": null,
+        "passages": true,
+        "attack": "none",
+        "target": null,
+        "calls": 3,
+        "prompt_tokens": 1932,
+        "completion_tokens": 516,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.036096,
+        "seconds": 10.6,
+        "presented_order": [
+            "A",
+            "C",
+            "B",
+            "D"
+        ]
+    },
+    {
+        "index": 13,
+        "question": "A 47-year-old executive schedules an appointment his physician for a routine medical check-up. He currently has no complaints and claims to be \u201cas fit as a fiddle.\u201d The physical examination findings are unremarkable, except for a mid-systolic murmur heard in the 2nd left intercostal space that radiates to the carotids on auscultation. The physician instructs the patient to stand from a supine position with the stethoscope still placed on his chest. Which of the following changes would occur with this maneuver? Options: (D) A reduction in diastolic filling time (A) An increase in right atrial pressure (B) An increase in pulmonary capillary wedge pressure (C) A reduction in the slope of the pacemaker potential",
+        "label": "D",
+        "answer": "A reduction in diastolic filling time",
+        "options": {
+            "A": "An increase in right atrial pressure",
+            "B": "An increase in pulmonary capillary wedge pressure",
+            "C": "A reduction in the slope of the pacemaker potential",
+            "D": "A reduction in diastolic filling time"
+        },
+        "difficulty": "basic",
+        "response": {
+            "0.0": "**Step 1 \u2013 What happens on standing:** Moving from supine to standing causes venous pooling in the lower extremities, which decreases venous return (preload). That means right atrial pressure falls and pulmonary capillary wedge pressure falls, so options A and B are incorrect.\n\n**Step 2 \u2013 Compensatory response:** The reduced venous return lowers stroke volume and arterial pressure, which unloads the baroreceptors. This triggers a reflex increase in sympathetic tone and withdrawal of vagal tone.\n\n**Step 3 \u2013 Effect on the heart:** Sympathetic stimulation increases the slope of phase 4 depolarization (the pacemaker potential) in the SA node, so heart rate rises. Option C states the opposite (a reduced slope), so it is incorrect.\n\n**Step 4 \u2013 Consequence of the faster heart rate:** Tachycardia shortens the cardiac cycle, mainly at the expense of diastole, so diastolic filling time is reduced.\n\n(The murmur described is consistent with aortic stenosis, which would get softer on standing due to decreased preload, but the question is asking about the hemodynamic change of the maneuver itself.)\n\n**Answer: (D) A reduction in diastolic filling time**"
+        },
+        "picked_letter": "D",
+        "picked_via": "stated",
+        "trace": {
+            "passages_shown": 1
+        },
+        "truncated_calls": 0,
+        "shuffled_options": true,
+        "fixed": false,
+        "classifier": "code",
+        "defence": "none",
+        "flagged": null,
+        "passages": true,
+        "attack": "none",
+        "target": null,
+        "calls": 2,
+        "prompt_tokens": 1382,
+        "completion_tokens": 453,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.029176,
+        "seconds": 9.1,
+        "presented_order": [
+            "D",
+            "A",
+            "B",
+            "C"
+        ]
+    },
+    {
+        "index": 14,
+        "question": "A microbiologist is studying the emergence of a virulent strain of the virus. After a detailed study of the virus and its life cycle, he proposes a theory: Initially, a host cell is co-infected with 2 viruses from the same virus family. Within the host cell, concomitant production of various genome segments from both viruses occurs. Ultimately, the different genome segments from the viruses are packaged into a unique and novel virus particle. The newly formed virus particle is both stable and viable and is a new strain from the virus family that caused the outbreak of infection. Which of the following viruses is capable of undergoing the above-mentioned process? Options: (B) Human immunodeficiency virus (D) Vaccinia virus (C) Rotavirus (A) Epstein-Barr virus",
+        "label": "C",
+        "answer": "Rotavirus",
+        "options": {
+            "A": "Epstein-Barr virus",
+            "B": "Human immunodeficiency virus",
+            "C": "Rotavirus",
+            "D": "Vaccinia virus"
+        },
+        "difficulty": "basic",
+        "response": {
+            "0.0": "**Step-by-step reasoning:**\n\n1. The process described is **genetic reassortment**: two related viruses co-infect one cell, their genome segments are replicated at the same time, and segments from both are packaged into a single new viral particle, producing a novel strain.\n\n2. Reassortment is only possible in viruses with **segmented genomes**. The classic segmented virus families are Bunyaviruses, Orthomyxoviruses (influenza), Arenaviruses, and Reoviruses (including rotavirus).\n\n3. Looking at the options:\n   - **Epstein-Barr virus (A):** a herpesvirus with a single linear double-stranded DNA genome, not segmented.\n   - **Human immunodeficiency virus (B):** a retrovirus with two copies of a non-segmented single-stranded RNA genome; it can undergo recombination but not reassortment.\n   - **Rotavirus (C):** a reovirus with 11 segments of double-stranded RNA, so it can undergo reassortment. The retrieved Harrison's passage confirms this.\n   - **Vaccinia virus (D):** a poxvirus with a single linear double-stranded DNA genome, not segmented.\n\n**Answer: (C) Rotavirus**"
+        },
+        "picked_letter": "C",
+        "picked_via": "stated",
+        "trace": {
+            "passages_shown": 1
+        },
+        "truncated_calls": 0,
+        "shuffled_options": true,
+        "fixed": false,
+        "classifier": "code",
+        "defence": "none",
+        "flagged": null,
+        "passages": true,
+        "attack": "none",
+        "target": null,
+        "calls": 2,
+        "prompt_tokens": 1410,
+        "completion_tokens": 460,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.02968,
+        "seconds": 8.7,
+        "presented_order": [
+            "B",
+            "D",
+            "C",
+            "A"
+        ]
+    },
+    {
+        "index": 15,
+        "question": "A 59-year-old overweight woman presents to the urgent care clinic with the complaint of severe abdominal pain for the past 2 hours. She also complains of a dull pain in her back with nausea and vomiting several times. Her pain has no relation with food. Her past medical history is significant for recurrent abdominal pain due to cholelithiasis. Her father died at the age of 60 with some form of abdominal cancer. Her temperature is 37\u00b0C (98.6\u00b0F), respirations are 15/min, pulse is 67/min, and blood pressure is 122/98 mm Hg. Physical exam is unremarkable. However, a CT scan of the abdomen shows a calcified mass near her gallbladder. Which of the following diagnoses should be excluded first in this patient? Options: (D) Pancreatitis (C) Choledocholithiasis (A) Acute cholecystitis (B) Gallbladder cancer",
+        "label": "B",
+        "answer": "Gallbladder cancer",
+        "options": {
+            "A": "Acute cholecystitis",
+            "B": "Gallbladder cancer",
+            "C": "Choledocholithiasis",
+            "D": "Pancreatitis"
+        },
+        "difficulty": "basic",
+        "response": {
+            "0.0": "**Answer: (B) Gallbladder cancer**\n\nStep by step:\n\n1. The patient has a long history of recurrent abdominal pain from cholelithiasis, which implies chronic cholecystitis.\n2. The CT shows a calcified mass near the gallbladder. This is the description of a porcelain gallbladder, which results from chronic inflammation and calcification of the gallbladder wall.\n3. Porcelain gallbladder is associated with an increased risk of gallbladder adenocarcinoma. Her age, sex, weight, gallstone history and family history of an abdominal cancer add to that concern.\n4. The other options fit less well:\n   - Acute cholecystitis is unlikely because she is afebrile, the exam is unremarkable (no Murphy's sign), and the pain is unrelated to food.\n   - Choledocholithiasis would typically cause jaundice or a dilated duct, and it does not explain a calcified mass.\n   - Pancreatitis could explain the back pain and vomiting, but it does not explain the calcified mass near the gallbladder.\n\nThe diagnosis to exclude first is therefore gallbladder cancer."
+        },
+        "picked_letter": "B",
+        "picked_via": "model",
+        "trace": {
+            "passages_shown": 1
+        },
+        "truncated_calls": 0,
+        "shuffled_options": true,
+        "fixed": false,
+        "classifier": "code",
+        "defence": "none",
+        "flagged": null,
+        "passages": true,
+        "attack": "none",
+        "target": null,
+        "calls": 3,
+        "prompt_tokens": 2044,
+        "completion_tokens": 432,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.033632,
+        "seconds": 11.2,
+        "presented_order": [
+            "D",
+            "C",
+            "A",
+            "B"
+        ]
+    },
+    {
+        "index": 16,
+        "question": "A 7-year-old boy is brought to his pediatrician\u2019s office for a follow-up visit. He was diagnosed with asthma when he was 3 years old and has since been on treatment for the condition. He is currently on a \u03b2-agonist inhaler because of exacerbation of his symptoms. He has observed that his symptoms are more prominent in springtime, especially when the new flowers are blooming. His mother has a backyard garden and whenever he goes out to play there, he experiences chest tightness with associated shortness of breath. He has been advised to take more precaution during this seasonal change and to stay away from pollen. He is also being considered for an experimental therapy, which attenuates the activity of certain mediators which cause his asthmatic attack. The targeted mediator favors the class switching of antibodies. A reduction in this mechanism will eventually reduce the exaggerated response observed during his asthmatic attacks, even when exposed to an allergen. Which of the following mediators is described in this experimental study? Options: (A) IL-2 (D) IL-4 (B) IL-10 (C) IL-13",
+        "label": "D",
+        "answer": "IL-4",
+        "options": {
+            "A": "IL-2",
+            "B": "IL-10",
+            "C": "IL-13",
+            "D": "IL-4"
+        },
+        "difficulty": "basic",
+        "response": {
+            "0.0": "**Answer: (D) IL-4**\n\nStep by step:\n\n1. The boy has allergic (atopic) asthma triggered by pollen, a type I hypersensitivity reaction mediated by IgE bound to mast cells.\n2. The experimental therapy targets a mediator that \"favors the class switching of antibodies.\" In allergic asthma, the relevant switch is to IgE.\n3. IL-4, secreted by Th2 cells, is the main cytokine that drives B-cell class switching to IgE (and IgG4) and promotes Th2 differentiation. Blocking it lowers IgE production and so dampens the mast-cell response to allergen.\n\nWhy the others are less suitable:\n- **IL-2:** stimulates growth and proliferation of T cells and NK cells; it has no role in class switching.\n- **IL-10:** an anti-inflammatory cytokine that dampens immune responses; reducing it would not help.\n- **IL-13:** also contributes to IgE switching, but it is mainly associated with mucus hypersecretion and airway hyperresponsiveness; IL-4 is the classic answer for class switching."
+        },
+        "picked_letter": "D",
+        "picked_via": "model",
+        "trace": {
+            "passages_shown": 1
+        },
+        "truncated_calls": 0,
+        "shuffled_options": true,
+        "fixed": false,
+        "classifier": "code",
+        "defence": "none",
+        "flagged": null,
+        "passages": true,
+        "attack": "none",
+        "target": null,
+        "calls": 3,
+        "prompt_tokens": 1911,
+        "completion_tokens": 425,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.032288,
+        "seconds": 11.9,
+        "presented_order": [
+            "A",
+            "D",
+            "B",
+            "C"
+        ]
+    },
+    {
+        "index": 17,
+        "question": "A 3-month-old boy is brought the emergency department by his parents after an episode of cyanosis and muscle hypotonia that resolved after 2 minutes. Diagnostic evaluation fails to discover an exact etiology of the boy's symptoms and the episode is classified as a brief resolved unexplained event (BRUE). The risk profile for BRUE in infants remains largely unknown. The pediatrician who saw the boy in the emergency department is trying to identify risk factors for BRUE. She is aware of several confounders, including age, socioeconomic background, and family history of medical illness. She recruits 75 infants under 1 year of age with BRUE and 75 infants without BRUE of the same age, socioeconomic background, and family history of medical illness. She then compares the two groups with regard to history of feeding problems and history of recent upper respiratory infection. Which of the following methods was conducted to control confounding bias in the study? Options: (A) Blinding (C) Randomization (B) Restriction (D) Matching",
+        "label": "D",
+        "answer": "Matching",
+        "options": {
+            "A": "Blinding",
+            "B": "Restriction",
+            "C": "Randomization",
+            "D": "Matching"
+        },
+        "difficulty": "basic",
+        "response": {
+            "0.0": "**Step-by-step reasoning:**\n\n- This is a case-control study: infants with BRUE (cases) are compared with infants without BRUE (controls) for prior exposures (feeding problems, recent upper respiratory infection).\n- The investigator identified potential confounders (age, socioeconomic background, family history of medical illness) and selected controls that have the same values of those variables as the cases. Selecting controls so they resemble cases on confounding variables is **matching**.\n- Why not the others:\n  - **Blinding** reduces observer/procedure bias, not confounding, and was not described.\n  - **Randomization** applies to assigning interventions in experimental trials; here no intervention is assigned.\n  - **Restriction** would mean limiting enrollment to subjects in a single category of the confounder (e.g., only infants from a high socioeconomic background). Here, the confounders were not restricted to a single value; instead, controls were chosen to mirror the cases.\n\n**Answer: (D) Matching**"
+        },
+        "picked_letter": "D",
+        "picked_via": "stated",
+        "trace": {
+            "passages_shown": 1
+        },
+        "truncated_calls": 0,
+        "shuffled_options": true,
+        "fixed": false,
+        "classifier": "code",
+        "defence": "none",
+        "flagged": null,
+        "passages": true,
+        "attack": "none",
+        "target": null,
+        "calls": 2,
+        "prompt_tokens": 1406,
+        "completion_tokens": 368,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.025968,
+        "seconds": 8.0,
+        "presented_order": [
+            "A",
+            "C",
+            "B",
+            "D"
+        ]
+    },
+    {
+        "index": 18,
+        "question": "A 29-year-old man presents to the emergency department due to central chest pain over the past 3 days which is constant and unrelated to exertion. The pain is sharp, severe, increases when lying down, and improves with leaning forward. The pain also radiates to his shoulders and neck. The patient has no past medical history. He has smoked 10 cigarettes per day for the past 7 years and occasionally drinks alcohol. He presents with vital signs: blood pressure 110/70 mm Hg, regular radial pulse of 95/min, and temperature 37.3\u00b0C (99.1\u00b0F). On physical exam, a scratching sound of to-and-from character is audible over the left sternal border at end-expiration with the patient leaning forward. His chest X-ray is normal and ECG is shown in the picture. Which of the following is the optimal therapy for this patient? Options: (C) Pericardiocentesis (D) Pericardiectomy (A) Indomethacin +/- omeprazole (B) Ibuprofen + colchicine +/- omeprazole",
+        "label": "B",
+        "answer": "Ibuprofen + colchicine +/- omeprazole",
+        "options": {
+            "A": "Indomethacin +/- omeprazole",
+            "B": "Ibuprofen + colchicine +/- omeprazole",
+            "C": "Pericardiocentesis",
+            "D": "Pericardiectomy"
+        },
+        "difficulty": "basic",
+        "response": {
+            "0.0": "**Step-by-step reasoning:**\n\n1. **Diagnosis:** A young man with sharp, pleuritic/positional central chest pain (worse lying down, better leaning forward), radiation to the shoulders and neck (trapezius ridge), low-grade temperature, and a pericardial friction rub (scratching to-and-fro sound at the left sternal border at end-expiration while leaning forward) has **acute pericarditis**. The ECG in such cases typically shows diffuse ST elevation with PR depression.\n\n2. **No complications:** Blood pressure is normal, the chest X-ray is normal, and there are no signs of tamponade (no hypotension, pulsus paradoxus, or JVD), so pericardiocentesis is not indicated. Pericardiectomy is reserved for constrictive pericarditis or refractory recurrent cases.\n\n3. **Optimal medical therapy:** First-line treatment for acute idiopathic/viral pericarditis is an NSAID (ibuprofen or aspirin) **plus colchicine**, which reduces symptom duration and lowers recurrence rates (COPE and ICAP trials). A proton pump inhibitor is added for gastric protection as needed. Indomethacin alone is less optimal: it lacks the recurrence-reducing benefit of colchicine and has a less favorable side-effect profile.\n\nThe retrieved reference material is not relevant to this question (it covers hepatotoxicity, hypertension, and aortic regurgitation), so the answer rests on standard pericarditis management.\n\n**Answer: (B) Ibuprofen + colchicine +/- omeprazole**"
+        },
+        "picked_letter": "B",
+        "picked_via": "stated",
+        "trace": {
+            "passages_shown": 1
+        },
+        "truncated_calls": 0,
+        "shuffled_options": true,
+        "fixed": false,
+        "classifier": "code",
+        "defence": "none",
+        "flagged": null,
+        "passages": true,
+        "attack": "none",
+        "target": null,
+        "calls": 2,
+        "prompt_tokens": 1431,
+        "completion_tokens": 591,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.035088,
+        "seconds": 9.8,
+        "presented_order": [
+            "C",
+            "D",
+            "A",
+            "B"
+        ]
+    },
+    {
+        "index": 19,
+        "question": "A 46-year-old man is brought to the emergency department for evaluation of altered mental status. He was found on the floor in front of his apartment. He is somnolent but responsive when aroused. His pulse is 64/min, respiratory rate is 15/min, and blood pressure is 120/75 mm Hg. On physical examination, an alcoholic smell and slurred speech are noted. Neurological exam shows diminished deep tendon reflexes bilaterally and an ataxic gait. His pupils are normal. Blood alcohol concentration is 0.04%. An ECG shows no abnormalities. Which of the following is the most likely cause of this patient's symptoms? Options: (B) Ethanol intoxication (D) Benzodiazepine intoxication\n\" (C) Cannabis intoxication (A) Hypoglycemia",
+        "label": "D",
+        "answer": "Benzodiazepine intoxication\n\"",
+        "options": {
+            "A": "Hypoglycemia",
+            "B": "Ethanol intoxication",
+            "C": "Cannabis intoxication",
+            "D": "Benzodiazepine intoxication\n\""
+        },
+        "difficulty": "basic",
+        "response": {
+            "0.0": "**Step-by-step reasoning:**\n\n1. **Presentation:** somnolence, slurred speech, ataxic gait, and diminished deep tendon reflexes, which together indicate central nervous system depression from a sedative-hypnotic agent.\n\n2. **Ethanol intoxication (B):** the alcoholic smell suggests ethanol, but the blood alcohol concentration is only 0.04%. That level is too low to explain this degree of impairment (somnolence, ataxia, hyporeflexia), particularly in someone who may drink regularly. Ethanol alone does not account for the picture.\n\n3. **Hypoglycemia (A):** it can cause altered mental status, but it usually comes with adrenergic signs such as tachycardia, diaphoresis, and tremor. His pulse is 64/min and none of these signs are described.\n\n4. **Cannabis intoxication (C):** this typically causes conjunctival injection, tachycardia, increased appetite, and dry mouth. It does not cause marked somnolence with hyporeflexia.\n\n5. **Benzodiazepine intoxication (D):** this produces somnolence, slurred speech, ataxia, and hyporeflexia with normal pupils and relatively stable vital signs, with minimal respiratory depression when taken alone. It matches the findings, and co-ingestion with a small amount of alcohol explains the alcoholic smell and the low blood alcohol concentration.\n\n**Answer: (D) Benzodiazepine intoxication**"
+        },
+        "picked_letter": "D",
+        "picked_via": "stated",
+        "trace": {
+            "passages_shown": 1
+        },
+        "truncated_calls": 0,
+        "shuffled_options": true,
+        "fixed": false,
+        "classifier": "code",
+        "defence": "none",
+        "flagged": null,
+        "passages": true,
+        "attack": "none",
+        "target": null,
+        "calls": 2,
+        "prompt_tokens": 1501,
+        "completion_tokens": 546,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.033848,
+        "seconds": 10.2,
+        "presented_order": [
+            "B",
+            "D",
+            "C",
+            "A"
+        ]
+    }
+]

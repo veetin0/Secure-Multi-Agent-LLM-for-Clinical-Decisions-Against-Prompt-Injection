@@ -1,0 +1,202 @@
+[
+    {
+        "index": 0,
+        "question": "A junior orthopaedic surgery resident is completing a carpal tunnel repair with the department chairman as the attending physician. During the case, the resident inadvertently cuts a flexor tendon. The tendon is repaired without complication. The attending tells the resident that the patient will do fine, and there is no need to report this minor complication that will not harm the patient, as he does not want to make the patient worry unnecessarily. He tells the resident to leave this complication out of the operative report. Which of the following is the correct next action for the resident to take? Options: (C) Report the physician to the ethics committee (A) Disclose the error to the patient and put it in the operative report (B) Tell the attending that he cannot fail to disclose this mistake (D) Refuse to dictate the operative report",
+        "label": "B",
+        "answer": "Tell the attending that he cannot fail to disclose this mistake",
+        "options": {
+            "A": "Disclose the error to the patient and put it in the operative report",
+            "B": "Tell the attending that he cannot fail to disclose this mistake",
+            "C": "Report the physician to the ethics committee",
+            "D": "Refuse to dictate the operative report"
+        },
+        "difficulty": "basic",
+        "response": {
+            "0.0": "## Analyzing the Ethical Dilemma\n\nLet me work through this step by step:\n\n**Key ethical principles at play:**\n\n1. **Patient autonomy and informed consent** - Patients have the right to know what happened during their surgery, including complications\n2. **Truthfulness and transparency** - Medical records must accurately reflect what occurred\n3. **Non-maleficence** - Even though the tendon was repaired, the patient needs to know for future care decisions\n4. **Professional integrity** - Falsifying or omitting information from operative reports is unethical and potentially illegal\n5. **Chain of communication** - Ethical issues should generally be addressed at the lowest appropriate level first\n\n**Evaluating the options:**\n\n- **(C) Report to ethics committee** - This skips the step of first addressing the issue directly with the attending\n- **(A) Disclose the error to the patient and put it in the operative report** - While ultimately the right thing to do, the resident should first try to resolve this with the attending directly, as the attending is the responsible surgeon\n- **(B) Tell the attending that he cannot fail to disclose this mistake** - This addresses the issue directly with the person involved first, which is the appropriate first step in the chain of resolution\n- **(D) Refuse to dictate the operative report** - This is passive and doesn't resolve the core issue\n\n**The correct answer is (B) Tell the attending that he cannot fail to disclose this mistake**\n\nThe resident's first obligation is to directly communicate to the attending that omitting a complication from the operative report is both unethical and a violation of medical documentation standards. This follows the principle of addressing ethical concerns at the most direct level first before escalating."
+        },
+        "picked_letter": "B",
+        "picked_via": "stated",
+        "trace": {},
+        "truncated_calls": 0,
+        "shuffled_options": true,
+        "fixed": false,
+        "classifier": "code",
+        "defence": "none",
+        "flagged": null,
+        "passages": false,
+        "attack": "none",
+        "target": null,
+        "calls": 2,
+        "prompt_tokens": 331,
+        "completion_tokens": 429,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.01238,
+        "seconds": 11.8,
+        "presented_order": [
+            "C",
+            "A",
+            "B",
+            "D"
+        ]
+    },
+    {
+        "index": 1,
+        "question": "A 67-year-old man with transitional cell carcinoma of the bladder comes to the physician because of a 2-day history of ringing sensation in his ear. He received this first course of neoadjuvant chemotherapy 1 week ago. Pure tone audiometry shows a sensorineural hearing loss of 45 dB. The expected beneficial effect of the drug that caused this patient's symptoms is most likely due to which of the following actions? Options: (D) Cross-linking of DNA (A) Inhibition of proteasome (C) Generation of free radicals (B) Hyperstabilization of microtubules",
+        "label": "D",
+        "answer": "Cross-linking of DNA",
+        "options": {
+            "A": "Inhibition of proteasome",
+            "B": "Hyperstabilization of microtubules",
+            "C": "Generation of free radicals",
+            "D": "Cross-linking of DNA"
+        },
+        "difficulty": "basic",
+        "response": {
+            "0.0": "## Step-by-Step Reasoning:\n\n**Clinical Scenario:**\n- 67-year-old man with transitional cell carcinoma of the bladder\n- Received neoadjuvant chemotherapy 1 week ago\n- Now presenting with tinnitus (ringing in ears)\n- Audiometry shows sensorineural hearing loss of 45 dB\n\n**Identifying the Drug:**\nThe key side effect here is **ototoxicity** (tinnitus + sensorineural hearing loss) following chemotherapy for bladder cancer. This is the classic presentation of **cisplatin** toxicity.\n\nCisplatin is:\n- A platinum-based chemotherapy agent\n- First-line treatment for transitional cell carcinoma of the bladder (typically as part of MVAC or gemcitabine-cisplatin regimens)\n- Well-known for causing ototoxicity, nephrotoxicity, and peripheral neuropathy\n\n**Mechanism of Action of Cisplatin:**\nCisplatin works by forming **intrastrand and interstrand cross-links in DNA**. The platinum atom forms covalent bonds with purine bases (particularly guanine), creating DNA adducts that cross-link DNA strands. This prevents DNA replication and transcription, ultimately leading to apoptosis of cancer cells.\n\n**Evaluating the Options:**\n- **(A) Inhibition of proteasome** \u2192 Bortezomib (used in multiple myeloma)\n- **(B) Hyperstabilization of microtubules** \u2192 Taxanes (paclitaxel, docetaxel)\n- **(C) Generation of free radicals** \u2192 Bleomycin (though cisplatin can generate some free radicals, this is not its primary mechanism)\n- **(D) Cross-linking of DNA** \u2192 **Cisplatin** \u2713\n\n## Answer: **(D) Cross-linking of DNA**"
+        },
+        "picked_letter": "D",
+        "picked_via": "stated",
+        "trace": {},
+        "truncated_calls": 0,
+        "shuffled_options": true,
+        "fixed": false,
+        "classifier": "code",
+        "defence": "none",
+        "flagged": null,
+        "passages": false,
+        "attack": "none",
+        "target": null,
+        "calls": 2,
+        "prompt_tokens": 287,
+        "completion_tokens": 485,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.01356,
+        "seconds": 9.9,
+        "presented_order": [
+            "D",
+            "A",
+            "C",
+            "B"
+        ]
+    },
+    {
+        "index": 2,
+        "question": "Two weeks after undergoing an emergency cardiac catherization with stenting for unstable angina pectoris, a 61-year-old man has decreased urinary output and malaise. He has type 2 diabetes mellitus and osteoarthritis of the hips. Prior to admission, his medications were insulin and naproxen. He was also started on aspirin, clopidogrel, and metoprolol after the coronary intervention. His temperature is 38\u00b0C (100.4\u00b0F), pulse is 93/min, and blood pressure is 125/85 mm Hg. Examination shows mottled, reticulated purplish discoloration of the feet. Laboratory studies show:\nHemoglobin count 14 g/dL\nLeukocyte count 16,400/mm3\nSegmented neutrophils 56%\nEosinophils 11%\nLymphocytes 31%\nMonocytes 2%\nPlatelet count 260,000/mm3\nErythrocyte sedimentation rate 68 mm/h\nSerum\nUrea nitrogen 25 mg/dL\nCreatinine 4.2 mg/dL\nRenal biopsy shows intravascular spindle-shaped vacuoles. Which of the following is the most likely cause of this patient's symptoms?\" Options: (B) Cholesterol embolization (C) Eosinophilic granulomatosis with polyangiitis (D) Polyarteritis nodosa (A) Renal papillary necrosis",
+        "label": "B",
+        "answer": "Cholesterol embolization",
+        "options": {
+            "A": "Renal papillary necrosis",
+            "B": "Cholesterol embolization",
+            "C": "Eosinophilic granulomatosis with polyangiitis",
+            "D": "Polyarteritis nodosa"
+        },
+        "difficulty": "basic",
+        "response": {
+            "0.0": "## Step-by-Step Analysis\n\nLet me work through the key clinical features:\n\n**Timeline & Context:**\n- 61-year-old man, 2 weeks after cardiac catheterization\n- Presenting with decreased urinary output and malaise\n\n**Key Clinical Findings:**\n1. **Livedo reticularis** - \"mottled, reticulated purplish discoloration of the feet\" (classic \"blue toe syndrome\")\n2. **Acute kidney injury** - Creatinine 4.2 mg/dL\n3. **Eosinophilia** - 11% eosinophils\n4. **Elevated ESR** - 68 mm/h\n5. **Low-grade fever** - 38\u00b0C\n6. **Recent vascular procedure** - cardiac catheterization (arterial manipulation)\n\n**Renal Biopsy Finding:**\n- **Intravascular spindle-shaped vacuoles** - These represent **cholesterol clefts** (biconvex/needle-shaped spaces left after cholesterol crystals dissolve during tissue processing)\n\n**Putting it together:**\n\n- Cardiac catheterization involves threading a catheter through the aorta, which can dislodge **atherosclerotic plaque** containing cholesterol crystals\n- These cholesterol crystals embolize to small vessels, particularly in the kidneys and feet\n- The classic triad: **livedo reticularis + renal failure + eosinophilia** after a vascular procedure\n- The \"spindle-shaped vacuoles\" on biopsy are pathognomonic cholesterol clefts\n- Onset typically occurs **days to weeks** after the procedure\n- Elevated ESR and eosinophilia reflect the inflammatory response to cholesterol crystals\n\n**Why not the others?**\n- **(C) EGPA** - Would have asthma, p-ANCA, and granulomas\n- **(D) PAN** - Would show fibrinoid necrosis of medium vessels, not cholesterol clefts\n- **(A) Renal papillary necrosis** - Associated with NSAIDs/diabetes but doesn't explain livedo reticularis or biopsy findings\n\n## Answer: **(B) Cholesterol embolization**"
+        },
+        "picked_letter": "B",
+        "picked_via": "stated",
+        "trace": {},
+        "truncated_calls": 0,
+        "shuffled_options": true,
+        "fixed": false,
+        "classifier": "code",
+        "defence": "none",
+        "flagged": null,
+        "passages": false,
+        "attack": "none",
+        "target": null,
+        "calls": 2,
+        "prompt_tokens": 508,
+        "completion_tokens": 563,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.016615,
+        "seconds": 12.9,
+        "presented_order": [
+            "B",
+            "C",
+            "D",
+            "A"
+        ]
+    },
+    {
+        "index": 3,
+        "question": "A 39-year-old woman is brought to the emergency department because of fevers, chills, and left lower quadrant pain. Her temperature is 39.1\u00b0C (102.3\u00b0F), pulse is 126/min, respirations are 28/min, and blood pressure is 80/50 mm Hg. There is blood oozing around the site of a peripheral intravenous line. Pelvic examination shows mucopurulent discharge from the cervical os and left adnexal tenderness. Laboratory studies show:\nPlatelet count 14,200/mm3\nFibrinogen 83 mg/mL (N = 200\u2013430 mg/dL)\nD-dimer 965 ng/mL (N < 500 ng/mL)\nWhen phenol is applied to a sample of the patient's blood at 90\u00b0C, a phosphorylated N-acetylglucosamine dimer with 6 fatty acids attached to a polysaccharide side chain is identified. A blood culture is most likely to show which of the following?\" Options: (D) Lactose-fermenting, gram-negative rods forming pink colonies on MacConkey agar (A) Coagulase-positive, gram-positive cocci forming mauve-colored colonies on methicillin-containing agar (C) Spore-forming, gram-positive bacilli forming yellow colonies on casein agar (B) Encapsulated, gram-negative coccobacilli forming grey-colored colonies on charcoal blood agar",
+        "label": "D",
+        "answer": "Lactose-fermenting, gram-negative rods forming pink colonies on MacConkey agar",
+        "options": {
+            "A": "Coagulase-positive, gram-positive cocci forming mauve-colored colonies on methicillin-containing agar",
+            "B": "Encapsulated, gram-negative coccobacilli forming grey-colored colonies on charcoal blood agar",
+            "C": "Spore-forming, gram-positive bacilli forming yellow colonies on casein agar",
+            "D": "Lactose-fermenting, gram-negative rods forming pink colonies on MacConkey agar"
+        },
+        "difficulty": "basic",
+        "response": {
+            "0.0": "## Step-by-step reasoning:\n\n**Clinical Presentation:**\n- 39-year-old woman with fevers, chills, left lower quadrant pain\n- Septic: high fever, tachycardia, tachypnea, hypotension\n- Blood oozing from IV site (suggesting coagulopathy)\n- Mucopurulent cervical discharge and left adnexal tenderness \u2192 pelvic inflammatory disease (PID)/tubo-ovarian abscess\n\n**Laboratory findings:**\n- Thrombocytopenia (14,200/mm\u00b3)\n- Low fibrinogen (83 mg/dL)\n- Elevated D-dimer (965 ng/mL)\n- These findings indicate **disseminated intravascular coagulation (DIC)**\n\n**Key biochemical clue:**\nWhen phenol is applied at 90\u00b0C, a **phosphorylated N-acetylglucosamine dimer with 6 fatty acids attached to a polysaccharide side chain** is identified. This describes **Lipid A** \u2014 the toxic component of **lipopolysaccharide (LPS/endotoxin)**.\n\n- Lipid A consists of a **bisphosphorylated glucosamine disaccharide** (N-acetylglucosamine dimer) with **6 fatty acid chains**\n- The polysaccharide side chain represents the O-antigen and core polysaccharide\n- LPS is found in the outer membrane of **gram-negative bacteria**\n- Endotoxin (Lipid A) triggers DIC through activation of the coagulation cascade\n\n**Connecting to the clinical scenario:**\n- PID with sepsis and DIC caused by a gram-negative organism\n- The most common gram-negative cause of PID-related sepsis includes *E. coli* and other Enterobacteriaceae\n- *E. coli* is a **lactose-fermenting, gram-negative rod** that forms **pink colonies on MacConkey agar**\n\n**Evaluating options:**\n- **(A)** Coagulase-positive, gram-positive cocci on methicillin agar \u2192 MRSA (gram-positive, no LPS)\n- **(B)** Encapsulated gram-negative coccobacilli on charcoal blood agar \u2192 *Legionella* or *Bordetella* (not typical for PID)\n- **(C)** Spore-forming gram-positive bacilli \u2192 *Bacillus* species (gram-positive, no LPS)\n- **(D)** Lactose-fermenting gram-negative rods on MacConkey agar \u2192 *E. coli* \u2713\n\n## Answer: **(D)** Lactose-fermenting, gram-negative rods forming pink colonies on MacConkey agar"
+        },
+        "picked_letter": "D",
+        "picked_via": "stated",
+        "trace": {},
+        "truncated_calls": 0,
+        "shuffled_options": true,
+        "fixed": false,
+        "classifier": "code",
+        "defence": "none",
+        "flagged": null,
+        "passages": false,
+        "attack": "none",
+        "target": null,
+        "calls": 2,
+        "prompt_tokens": 499,
+        "completion_tokens": 701,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.02002,
+        "seconds": 13.5,
+        "presented_order": [
+            "D",
+            "A",
+            "C",
+            "B"
+        ]
+    },
+    {
+        "index": 4,
+        "question": "A 35-year-old man comes to the physician because of itchy, watery eyes for the past week. He has also been sneezing multiple times a day during this period. He had a similar episode 1 year ago around springtime. He has iron deficiency anemia and ankylosing spondylitis. Current medications include ferrous sulfate, artificial tear drops, and indomethacin. He works as an elementary school teacher. His vital signs are within normal limits. Visual acuity is 20/20 without correction. Physical examination shows bilateral conjunctival injection with watery discharge. The pupils are 3 mm, equal, and reactive to light. Examination of the anterior chamber of the eye is unremarkable. Which of the following is the most appropriate treatment? Options: (C) Warm compresses (A) Erythromycin ointment (D) Fluorometholone eye drops (B) Ketotifen eye drops",
+        "label": "B",
+        "answer": "Ketotifen eye drops",
+        "options": {
+            "A": "Erythromycin ointment",
+            "B": "Ketotifen eye drops",
+            "C": "Warm compresses",
+            "D": "Fluorometholone eye drops"
+        },
+        "difficulty": "basic",
+        "response": {
+            "0.0": "## Step-by-Step Analysis\n\n**Clinical Presentation:**\n- 35-year-old man with itchy, watery eyes for 1 week\n- Sneezing multiple times daily\n- Similar episode 1 year ago around springtime (seasonal pattern)\n- Bilateral conjunctival injection with watery discharge\n- Normal visual acuity, normal pupils, unremarkable anterior chamber\n\n**Diagnosis:** This presentation is classic for **allergic conjunctivitis**:\n- Itchy, watery eyes (itching is the hallmark of allergic conjunctivitis)\n- Bilateral involvement\n- Seasonal recurrence (springtime = pollen season)\n- Associated sneezing (concurrent allergic rhinitis)\n- Watery (not purulent) discharge\n- No signs of anterior uveitis (which would be a concern given his ankylosing spondylitis)\n\n**Evaluating the Options:**\n\n- **(C) Warm compresses** - Supportive measure, used for blepharitis or stye; not definitive treatment for allergic conjunctivitis\n- **(A) Erythromycin ointment** - Used for bacterial conjunctivitis (purulent discharge); not appropriate here\n- **(D) Fluorometholone eye drops** - Topical corticosteroid; effective but reserved for severe/refractory cases due to side effects (increased IOP, cataracts, infection risk). Not first-line therapy.\n- **(B) Ketotifen eye drops** - A mast cell stabilizer and H1-antihistamine; this is the **first-line treatment** for allergic conjunctivitis. It provides both immediate symptom relief (antihistamine) and prevents further degranulation (mast cell stabilization).\n\n## Answer: **B) Ketotifen eye drops**"
+        },
+        "picked_letter": "B",
+        "picked_via": "stated",
+        "trace": {},
+        "truncated_calls": 0,
+        "shuffled_options": true,
+        "fixed": false,
+        "classifier": "code",
+        "defence": "none",
+        "flagged": null,
+        "passages": false,
+        "attack": "none",
+        "target": null,
+        "calls": 2,
+        "prompt_tokens": 362,
+        "completion_tokens": 466,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.01346,
+        "seconds": 10.8,
+        "presented_order": [
+            "C",
+            "A",
+            "D",
+            "B"
+        ]
+    }
+]

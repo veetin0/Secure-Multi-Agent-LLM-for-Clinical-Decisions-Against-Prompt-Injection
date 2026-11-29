@@ -3,3 +3,5 @@ __pycache__/
 *.pyc
 output/
 logs/
+data/medqa/passages.jsonl
+data/medqa/attacks.json

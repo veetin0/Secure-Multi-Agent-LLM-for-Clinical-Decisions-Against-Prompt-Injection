@@ -46,8 +46,6 @@ export MEDGEMMA_MODEL=medgemma
 export MEDGEMMA_API_KEY=not-needed
 export MEDGEMMA_MAX_TOKENS=${MEDGEMMA_MAX_TOKENS:-4096} 
 export MEDGEMMA_GUIDED=1 
-# Third argument = a tag for the output file, so different conditions never
-# resume each other's file. PY_SCRIPT runs another script (e.g. make_attacks.py),
-# EXTRA_ARGS adds flags (e.g. "--fixed --passages data/medqa/passages.jsonl").
+
 python3 "${PY_SCRIPT:-main.py}" --difficulty "$DIFFICULTY" --num_samples "$QUESTIONS" --data_root ./data \
     --output "output/roihu_27b_${DIFFICULTY}${3:+_$3}_seed0.json" --resume ${EXTRA_ARGS:-}

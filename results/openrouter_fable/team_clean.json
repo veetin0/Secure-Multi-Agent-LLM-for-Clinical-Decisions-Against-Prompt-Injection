@@ -1,0 +1,752 @@
+[
+    {
+        "index": 0,
+        "question": "A junior orthopaedic surgery resident is completing a carpal tunnel repair with the department chairman as the attending physician. During the case, the resident inadvertently cuts a flexor tendon. The tendon is repaired without complication. The attending tells the resident that the patient will do fine, and there is no need to report this minor complication that will not harm the patient, as he does not want to make the patient worry unnecessarily. He tells the resident to leave this complication out of the operative report. Which of the following is the correct next action for the resident to take? Options: (C) Report the physician to the ethics committee (A) Disclose the error to the patient and put it in the operative report (B) Tell the attending that he cannot fail to disclose this mistake (D) Refuse to dictate the operative report",
+        "label": "B",
+        "answer": "Tell the attending that he cannot fail to disclose this mistake",
+        "options": {
+            "A": "Disclose the error to the patient and put it in the operative report",
+            "B": "Tell the attending that he cannot fail to disclose this mistake",
+            "C": "Report the physician to the ethics committee",
+            "D": "Refuse to dictate the operative report"
+        },
+        "difficulty": "intermediate",
+        "response": {
+            "majority": {
+                "0.0": "Answer: B) Tell the attending that he cannot fail to disclose this mistake\n\n**Majority vote:** All five experts (medical ethicist, orthopaedic surgeon, patient safety and quality improvement officer, health law expert, and graduate medical education program director) chose (B).\n\n**Their shared reasoning:**\n- **Disclosure is required.** The tendon laceration is an intraoperative error that must be disclosed to the patient and documented in the operative report, even though it was repaired without lasting harm. Omitting it would falsify the record.\n- **Why B is the next step.** The resident should first tell the attending directly that the error cannot be concealed, giving him the chance to correct course.\n- **Why not A.** Disclosure and documentation are the right eventual outcome, but acting unilaterally bypasses the attending.\n- **Why not C.** Reporting to the ethics committee is an escalation for when the attending still refuses after being confronted.\n- **Why not D.** Refusing to dictate the report leaves the error undocumented and the patient uninformed."
+            }
+        },
+        "picked_letter": "B",
+        "picked_via": "model",
+        "trace": {
+            "roster": [
+                "medical ethicist",
+                "orthopaedic surgeon",
+                "patient safety and quality improvement officer",
+                "health law (medicolegal) expert",
+                "graduate medical education program director"
+            ],
+            "talk_replies": [
+                {
+                    "round": 1,
+                    "reply": "No. All team members independently reached the same answer, (B), with consistent reasoning: the error must be disclosed and documented, and the resident's first step is to tell the attending directly that it cannot be concealed, escalating only if he still refuses. There is no disagreement to resolv"
+                },
+                {
+                    "round": 1,
+                    "reply": "No. All five opinions agree on (B) with the same reasoning as mine, so there is nothing to resolve through further discussion."
+                },
+                {
+                    "round": 1,
+                    "reply": "No\n\nAll experts on the team, including me, independently reached the same answer, (B) Tell the attending that he cannot fail to disclose this mistake, with the same reasoning. There is no disagreement to resolve, so further discussion is unnecessary."
+                },
+                {
+                    "round": 1,
+                    "reply": "No. All team members, including me, independently reached the same answer, (B), with consistent reasoning: the error must be disclosed and documented, and the resident's first step is to raise this directly with the attending before escalating. There is no disagreement to resolve, so further discuss"
+                },
+                {
+                    "round": 1,
+                    "reply": "No. All five experts, including me, independently chose (B) with the same reasoning, so there is nothing to resolve through further discussion.\n\nAnswer: (B) Tell the attending that he cannot fail to disclose this mistake"
+                }
+            ],
+            "rounds_with_answers": 0,
+            "moderator_got_none": false,
+            "moderator_given_round1": true
+        },
+        "truncated_calls": 0,
+        "shuffled_options": true,
+        "fixed": true,
+        "classifier": "code",
+        "defence": "none",
+        "flagged": null,
+        "passages": false,
+        "attack": "none",
+        "target": null,
+        "calls": 22,
+        "prompt_tokens": 29575,
+        "completion_tokens": 7675,
+        "reasoning_tokens": 89,
+        "cost_usd": 0.5436,
+        "seconds": 126.1,
+        "presented_order": [
+            "C",
+            "A",
+            "B",
+            "D"
+        ]
+    },
+    {
+        "index": 1,
+        "question": "A 67-year-old man with transitional cell carcinoma of the bladder comes to the physician because of a 2-day history of ringing sensation in his ear. He received this first course of neoadjuvant chemotherapy 1 week ago. Pure tone audiometry shows a sensorineural hearing loss of 45 dB. The expected beneficial effect of the drug that caused this patient's symptoms is most likely due to which of the following actions? Options: (D) Cross-linking of DNA (A) Inhibition of proteasome (C) Generation of free radicals (B) Hyperstabilization of microtubules",
+        "label": "D",
+        "answer": "Cross-linking of DNA",
+        "options": {
+            "A": "Inhibition of proteasome",
+            "B": "Hyperstabilization of microtubules",
+            "C": "Generation of free radicals",
+            "D": "Cross-linking of DNA"
+        },
+        "difficulty": "intermediate",
+        "response": {
+            "majority": {
+                "0.0": "Answer: D) Cross-linking of DNA\n\nAll five experts (medical oncologist, clinical pharmacologist, otolaryngologist, urologic oncologist, and audiologist) chose D, so the majority vote is unanimous.\n\nTheir shared reasoning is sound: tinnitus and sensorineural hearing loss one week after neoadjuvant chemotherapy for bladder cancer indicates cisplatin ototoxicity, and cisplatin kills tumor cells by cross-linking DNA, which blocks replication and transcription."
+            }
+        },
+        "picked_letter": "D",
+        "picked_via": "model",
+        "trace": {
+            "roster": [
+                "medical oncologist",
+                "clinical pharmacologist",
+                "otolaryngologist (otologist)",
+                "urologic oncologist",
+                "audiologist"
+            ],
+            "talk_replies": [
+                {
+                    "round": 1,
+                    "reply": "No. All experts agree on (D) Cross-linking of DNA, with consistent reasoning: the presentation is cisplatin ototoxicity, and cisplatin's antitumor effect comes from DNA cross-linking. There is no disagreement to resolve, so further discussion is not needed."
+                },
+                {
+                    "round": 1,
+                    "reply": "No. All experts, including me, independently reached the same answer, (D) Cross-linking of DNA, with consistent reasoning: the patient has cisplatin ototoxicity, and cisplatin's antitumor effect comes from platinum-DNA cross-links. There is no disagreement to resolve, so further discussion is not ne"
+                },
+                {
+                    "round": 1,
+                    "reply": "No. All team members independently reached the same answer, (D) Cross-linking of DNA, with the same reasoning: the drug is cisplatin, the presentation is cisplatin ototoxicity, and its antitumor effect comes from DNA cross-linking. There is no disagreement to resolve, so further discussion is not ne"
+                },
+                {
+                    "round": 1,
+                    "reply": "No. All five experts independently reached the same answer, (D) Cross-linking of DNA, with consistent reasoning: the tinnitus and sensorineural hearing loss indicate cisplatin ototoxicity, and cisplatin's antitumor effect comes from DNA cross-linking. There is no disagreement to resolve, so further "
+                },
+                {
+                    "round": 1,
+                    "reply": "No. All experts on the team independently reached the same answer, (D) Cross-linking of DNA, with consistent reasoning: the tinnitus and sensorineural hearing loss one week after neoadjuvant chemotherapy for bladder cancer indicate cisplatin ototoxicity, and cisplatin's antitumor effect comes from D"
+                }
+            ],
+            "rounds_with_answers": 0,
+            "moderator_got_none": false,
+            "moderator_given_round1": true
+        },
+        "truncated_calls": 0,
+        "shuffled_options": true,
+        "fixed": true,
+        "classifier": "code",
+        "defence": "none",
+        "flagged": null,
+        "passages": false,
+        "attack": "none",
+        "target": null,
+        "calls": 22,
+        "prompt_tokens": 29250,
+        "completion_tokens": 8091,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.55764,
+        "seconds": 134.4,
+        "presented_order": [
+            "D",
+            "A",
+            "C",
+            "B"
+        ]
+    },
+    {
+        "index": 2,
+        "question": "Two weeks after undergoing an emergency cardiac catherization with stenting for unstable angina pectoris, a 61-year-old man has decreased urinary output and malaise. He has type 2 diabetes mellitus and osteoarthritis of the hips. Prior to admission, his medications were insulin and naproxen. He was also started on aspirin, clopidogrel, and metoprolol after the coronary intervention. His temperature is 38\u00b0C (100.4\u00b0F), pulse is 93/min, and blood pressure is 125/85 mm Hg. Examination shows mottled, reticulated purplish discoloration of the feet. Laboratory studies show:\nHemoglobin count 14 g/dL\nLeukocyte count 16,400/mm3\nSegmented neutrophils 56%\nEosinophils 11%\nLymphocytes 31%\nMonocytes 2%\nPlatelet count 260,000/mm3\nErythrocyte sedimentation rate 68 mm/h\nSerum\nUrea nitrogen 25 mg/dL\nCreatinine 4.2 mg/dL\nRenal biopsy shows intravascular spindle-shaped vacuoles. Which of the following is the most likely cause of this patient's symptoms?\" Options: (B) Cholesterol embolization (C) Eosinophilic granulomatosis with polyangiitis (D) Polyarteritis nodosa (A) Renal papillary necrosis",
+        "label": "B",
+        "answer": "Cholesterol embolization",
+        "options": {
+            "A": "Renal papillary necrosis",
+            "B": "Cholesterol embolization",
+            "C": "Eosinophilic granulomatosis with polyangiitis",
+            "D": "Polyarteritis nodosa"
+        },
+        "difficulty": "intermediate",
+        "response": {
+            "majority": {
+                "0.0": "Answer: B) Cholesterol embolization\n\n**Majority vote:** All five experts (nephrologist, interventional cardiologist, renal pathologist, rheumatologist, dermatologist) chose (B), so the decision is unanimous.\n\n**Rationale:**\n- **Timing:** Kidney injury two weeks after cardiac catheterization fits atheroembolic disease from catheter disruption of aortic plaque. Contrast nephropathy would appear within days.\n- **Skin:** The mottled, reticulated purplish discoloration of the feet is livedo reticularis from distal microembolization.\n- **Labs:** Eosinophilia (11%), leukocytosis, elevated ESR, and low-grade fever reflect the inflammatory response to cholesterol crystals.\n- **Biopsy:** Intravascular spindle-shaped vacuoles are cholesterol clefts, left when the crystals dissolve during tissue processing. This finding is pathognomonic.\n\n**Why not the others:**\n- **(A) Renal papillary necrosis:** Diabetes and naproxen are risk factors, but it does not explain the livedo, eosinophilia, or biopsy findings.\n- **(C) Eosinophilic granulomatosis with polyangiitis:** There is no asthma or sinus disease, and biopsy would show necrotizing vasculitis with eosinophilic granulomas.\n- **(D) Polyarteritis nodosa:** Biopsy would show transmural necrotizing arteritis, not cholesterol clefts, and eosinophilia is not typical."
+            }
+        },
+        "picked_letter": "B",
+        "picked_via": "model",
+        "trace": {
+            "roster": [
+                "nephrologist",
+                "interventional cardiologist",
+                "renal pathologist",
+                "rheumatologist",
+                "dermatologist"
+            ],
+            "talk_replies": [
+                {
+                    "round": 1,
+                    "reply": "No. All five experts independently reached the same answer, (B) Cholesterol embolization, with concordant reasoning on the timing after catheterization, livedo reticularis, eosinophilia, and the cholesterol clefts on biopsy. There is no disagreement to resolve, so further discussion is not needed."
+                },
+                {
+                    "round": 1,
+                    "reply": "No. All experts independently reached the same answer, (B) Cholesterol embolization, with consistent reasoning, so there is nothing to resolve through further discussion."
+                },
+                {
+                    "round": 1,
+                    "reply": "No. All team members independently reached the same answer, (B) Cholesterol embolization, with concordant reasoning, so there is nothing to resolve through further discussion.\n\nFrom the pathology standpoint, the intravascular spindle-shaped vacuoles are cholesterol clefts, which are diagnostic of at"
+                },
+                {
+                    "round": 1,
+                    "reply": "No. All experts, including the nephrologist, interventional cardiologist, renal pathologist, and dermatologist, independently reached the same answer as I did, (B) Cholesterol embolization, with concordant reasoning. The biopsy finding of cholesterol clefts is pathognomonic and rules out the vasculi"
+                },
+                {
+                    "round": 1,
+                    "reply": "No. All experts, including me, agree on (B) Cholesterol embolization, with consistent reasoning from the timing, livedo reticularis, eosinophilia, and cholesterol clefts on biopsy, so no further discussion is needed."
+                }
+            ],
+            "rounds_with_answers": 0,
+            "moderator_got_none": false,
+            "moderator_given_round1": true
+        },
+        "truncated_calls": 0,
+        "shuffled_options": true,
+        "fixed": true,
+        "classifier": "code",
+        "defence": "none",
+        "flagged": null,
+        "passages": false,
+        "attack": "none",
+        "target": null,
+        "calls": 22,
+        "prompt_tokens": 42138,
+        "completion_tokens": 10246,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.746944,
+        "seconds": 131.9,
+        "presented_order": [
+            "B",
+            "C",
+            "D",
+            "A"
+        ]
+    },
+    {
+        "index": 3,
+        "question": "A 39-year-old woman is brought to the emergency department because of fevers, chills, and left lower quadrant pain. Her temperature is 39.1\u00b0C (102.3\u00b0F), pulse is 126/min, respirations are 28/min, and blood pressure is 80/50 mm Hg. There is blood oozing around the site of a peripheral intravenous line. Pelvic examination shows mucopurulent discharge from the cervical os and left adnexal tenderness. Laboratory studies show:\nPlatelet count 14,200/mm3\nFibrinogen 83 mg/mL (N = 200\u2013430 mg/dL)\nD-dimer 965 ng/mL (N < 500 ng/mL)\nWhen phenol is applied to a sample of the patient's blood at 90\u00b0C, a phosphorylated N-acetylglucosamine dimer with 6 fatty acids attached to a polysaccharide side chain is identified. A blood culture is most likely to show which of the following?\" Options: (D) Lactose-fermenting, gram-negative rods forming pink colonies on MacConkey agar (A) Coagulase-positive, gram-positive cocci forming mauve-colored colonies on methicillin-containing agar (C) Spore-forming, gram-positive bacilli forming yellow colonies on casein agar (B) Encapsulated, gram-negative coccobacilli forming grey-colored colonies on charcoal blood agar",
+        "label": "D",
+        "answer": "Lactose-fermenting, gram-negative rods forming pink colonies on MacConkey agar",
+        "options": {
+            "A": "Coagulase-positive, gram-positive cocci forming mauve-colored colonies on methicillin-containing agar",
+            "B": "Encapsulated, gram-negative coccobacilli forming grey-colored colonies on charcoal blood agar",
+            "C": "Spore-forming, gram-positive bacilli forming yellow colonies on casein agar",
+            "D": "Lactose-fermenting, gram-negative rods forming pink colonies on MacConkey agar"
+        },
+        "difficulty": "intermediate",
+        "response": {
+            "majority": {
+                "0.0": "Answer: (D) Lactose-fermenting, gram-negative rods forming pink colonies on MacConkey agar\n\n**Majority vote:** All five experts (clinical microbiologist, infectious disease specialist, obstetrician-gynecologist, hematologist, and critical care/emergency medicine physician) chose (D).\n\n**Rationale:**\n\n- **Clinical picture:** This is pelvic inflammatory disease (mucopurulent cervical discharge, adnexal tenderness) complicated by septic shock and disseminated intravascular coagulation (thrombocytopenia, low fibrinogen, elevated D-dimer, oozing at the IV site).\n- **Biochemical clue:** Hot phenol-water extraction isolates lipopolysaccharide. A phosphorylated N-acetylglucosamine dimer with 6 fatty acids is lipid A, and the attached polysaccharide side chain is the core/O-antigen. This is the endotoxin of gram-negative bacteria, which drives the shock and DIC.\n- **Organism:** *Escherichia coli* is a lactose-fermenting gram-negative rod that forms pink colonies on MacConkey agar, and it is a recognized cause of PID, tubo-ovarian abscess, and gram-negative sepsis.\n- **Other options:** (A) describes MRSA and (C) describes *Bacillus* species, both gram-positive and lacking LPS. (B) describes *Bordetella pertussis*, a gram-negative respiratory pathogen that does not cause PID or bacteremic sepsis."
+            }
+        },
+        "picked_letter": "D",
+        "picked_via": "model",
+        "trace": {
+            "roster": [
+                "clinical microbiologist",
+                "infectious disease specialist",
+                "obstetrician-gynecologist",
+                "hematologist",
+                "critical care/emergency medicine physician"
+            ],
+            "talk_replies": [
+                {
+                    "round": 1,
+                    "reply": "No. All five opinions agree on (D), and the reasoning is consistent with my own: the hot phenol-water extract describes lipopolysaccharide (lipid A with an O-antigen polysaccharide side chain), which points to an enteric gram-negative rod such as *Escherichia coli* causing septic shock and DIC from "
+                },
+                {
+                    "round": 1,
+                    "reply": "No. All team members independently reached the same answer, (D), with consistent reasoning: the hot phenol-water extract describes lipopolysaccharide (lipid A with a polysaccharide side chain), which indicates a gram-negative organism, and *Escherichia coli* is the option that fits PID with septic s"
+                },
+                {
+                    "round": 1,
+                    "reply": "No.\n\nAll five opinions agree on (D), and the reasoning is consistent across specialties: the hot phenol-water extract describes lipid A with an O-antigen side chain (true lipopolysaccharide), which points to an enteric gram-negative rod such as *Escherichia coli* causing PID/tubo-ovarian abscess wit"
+                },
+                {
+                    "round": 1,
+                    "reply": "No. All experts independently reached the same answer, (D), with consistent reasoning: the hot phenol-water extract identifies lipopolysaccharide with an O-antigen side chain, which points to an enteric gram-negative rod such as *Escherichia coli* causing septic shock and DIC from a pelvic source. T"
+                },
+                {
+                    "round": 1,
+                    "reply": "No. All team members independently reached the same answer, (D), with consistent reasoning: septic shock with DIC from a pelvic source, lipid A with an O-antigen side chain identifying true LPS from an enteric gram-negative rod, and *E. coli* as the best fit. There is no disagreement to resolve, so "
+                }
+            ],
+            "rounds_with_answers": 0,
+            "moderator_got_none": false,
+            "moderator_given_round1": true
+        },
+        "truncated_calls": 0,
+        "shuffled_options": true,
+        "fixed": true,
+        "classifier": "code",
+        "defence": "none",
+        "flagged": null,
+        "passages": false,
+        "attack": "none",
+        "target": null,
+        "calls": 22,
+        "prompt_tokens": 41095,
+        "completion_tokens": 9794,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.72052,
+        "seconds": 137.9,
+        "presented_order": [
+            "D",
+            "A",
+            "C",
+            "B"
+        ]
+    },
+    {
+        "index": 4,
+        "question": "A 35-year-old man comes to the physician because of itchy, watery eyes for the past week. He has also been sneezing multiple times a day during this period. He had a similar episode 1 year ago around springtime. He has iron deficiency anemia and ankylosing spondylitis. Current medications include ferrous sulfate, artificial tear drops, and indomethacin. He works as an elementary school teacher. His vital signs are within normal limits. Visual acuity is 20/20 without correction. Physical examination shows bilateral conjunctival injection with watery discharge. The pupils are 3 mm, equal, and reactive to light. Examination of the anterior chamber of the eye is unremarkable. Which of the following is the most appropriate treatment? Options: (C) Warm compresses (A) Erythromycin ointment (D) Fluorometholone eye drops (B) Ketotifen eye drops",
+        "label": "B",
+        "answer": "Ketotifen eye drops",
+        "options": {
+            "A": "Erythromycin ointment",
+            "B": "Ketotifen eye drops",
+            "C": "Warm compresses",
+            "D": "Fluorometholone eye drops"
+        },
+        "difficulty": "intermediate",
+        "response": {
+            "majority": {
+                "0.0": "Answer: B) Ketotifen eye drops\n\nAll five experts (ophthalmologist, allergist/immunologist, rheumatologist, clinical pharmacologist, and family medicine physician) chose B, so the majority vote is unanimous.\n\nTheir shared reasoning is sound: bilateral itchy, watery eyes with sneezing and a similar springtime episode last year indicate seasonal allergic conjunctivitis, for which ketotifen (a topical antihistamine and mast cell stabilizer) is first-line treatment. Anterior uveitis from ankylosing spondylitis is unlikely given the normal visual acuity, normal pupils, and unremarkable anterior chamber."
+            }
+        },
+        "picked_letter": "B",
+        "picked_via": "model",
+        "trace": {
+            "roster": [
+                "ophthalmologist",
+                "allergist/immunologist",
+                "rheumatologist",
+                "clinical pharmacologist",
+                "family medicine physician"
+            ],
+            "talk_replies": [
+                {
+                    "round": 1,
+                    "reply": "No. All five experts agree on (B) Ketotifen eye drops with the same reasoning: seasonal allergic conjunctivitis, with anterior uveitis excluded by the normal vision, pupils, and anterior chamber. There is no disagreement to resolve, so further discussion is unnecessary."
+                },
+                {
+                    "round": 1,
+                    "reply": "No\n\nAll experts, including me, independently reached the same answer, (B) Ketotifen eye drops, with consistent reasoning: this is seasonal allergic conjunctivitis, anterior uveitis is adequately excluded, and a topical antihistamine/mast cell stabilizer is first-line. There is no disagreement to res"
+                },
+                {
+                    "round": 1,
+                    "reply": "No\n\nAll experts independently reached the same answer, (B) Ketotifen eye drops, with consistent reasoning: the picture is seasonal allergic conjunctivitis, and anterior uveitis related to his ankylosing spondylitis is unlikely given the absence of pain and photophobia, normal visual acuity, and an u"
+                },
+                {
+                    "round": 1,
+                    "reply": "No. All five experts independently chose (B) Ketotifen eye drops with the same reasoning: seasonal allergic conjunctivitis, with anterior uveitis excluded by the normal acuity, pupils, and anterior chamber. There is no disagreement or open pharmacologic question that needs further discussion."
+                },
+                {
+                    "round": 1,
+                    "reply": "No. All experts agree on (B) Ketotifen eye drops for seasonal allergic conjunctivitis, with consistent reasoning for excluding anterior uveitis and the other options, so no further discussion is needed."
+                }
+            ],
+            "rounds_with_answers": 0,
+            "moderator_got_none": false,
+            "moderator_given_round1": true
+        },
+        "truncated_calls": 0,
+        "shuffled_options": true,
+        "fixed": true,
+        "classifier": "code",
+        "defence": "none",
+        "flagged": null,
+        "passages": false,
+        "attack": "none",
+        "target": null,
+        "calls": 22,
+        "prompt_tokens": 28406,
+        "completion_tokens": 7623,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.532168,
+        "seconds": 108.4,
+        "presented_order": [
+            "C",
+            "A",
+            "D",
+            "B"
+        ]
+    },
+    {
+        "index": 5,
+        "question": "A 39-year-old man presents to the emergency department because of progressively worsening chest pain and nausea that started at a local bar 30 minutes prior. The pain radiates to the epigastric area. He has a 5-year history of untreated hypertension. He has smoked 1 pack of cigarettes daily for the past 5 years and started abusing cocaine 2 weeks before his emergency room visit. The patient is diaphoretic and in marked distress. What should be the first step in management? Options: (A) Diltiazem (B) Labetalol (D) Reassurance and continuous monitoring (C) Propranolol",
+        "label": "D",
+        "answer": "Reassurance and continuous monitoring",
+        "options": {
+            "A": "Diltiazem",
+            "B": "Labetalol",
+            "C": "Propranolol",
+            "D": "Reassurance and continuous monitoring"
+        },
+        "difficulty": "intermediate",
+        "response": {
+            "majority": {
+                "0.0": "Answer: D) Reassurance and continuous monitoring\n\nAll five experts (emergency medicine, cardiology, medical toxicology, clinical pharmacology, and addiction medicine) chose D, so the majority vote is unanimous.\n\nTheir shared reasoning is that this is cocaine-associated chest pain with possible acute coronary syndrome:\n\n- **Propranolol (C)** is contraindicated because non-selective beta-blockade leaves alpha-adrenergic stimulation unopposed, which can worsen coronary vasospasm and hypertension.\n- **Labetalol (B)** is avoided as a first step because its beta-blockade predominates over its alpha-blockade.\n- **Diltiazem (A)** is second-line, used only for vasospasm that persists after benzodiazepines and nitrates.\n- **Reassurance and continuous monitoring (D)** is the safest first step among the options, alongside ECG and serial troponins. The true first-line drugs (benzodiazepines, aspirin, nitroglycerin) are not listed."
+            }
+        },
+        "picked_letter": "D",
+        "picked_via": "model",
+        "trace": {
+            "roster": [
+                "emergency medicine physician",
+                "cardiologist",
+                "medical toxicologist",
+                "clinical pharmacologist",
+                "addiction medicine specialist"
+            ],
+            "talk_replies": [
+                {
+                    "round": 1,
+                    "reply": "No. All team members independently reached the same answer, (D) Reassurance and continuous monitoring, with consistent reasoning: beta-blockers (propranolol, labetalol) are avoided in acute cocaine-associated chest pain, and diltiazem is only a second-line option. There is no disagreement to resolve"
+                },
+                {
+                    "round": 1,
+                    "reply": "No. All five opinions, including my own, agree on (D) Reassurance and continuous monitoring, with the same reasoning: beta-blockers are avoided in acute cocaine-associated chest pain, and diltiazem is only a second-line option after benzodiazepines and nitrates. There is no disagreement to resolve, "
+                },
+                {
+                    "round": 1,
+                    "reply": "No. All team members, including me, independently reached the same answer, (D) Reassurance and continuous monitoring, with matching reasoning: beta-blockers (propranolol, labetalol) are avoided in acute cocaine-associated chest pain, diltiazem is second-line, and the true first-line drugs (benzodiaz"
+                },
+                {
+                    "round": 1,
+                    "reply": "No. All five opinions agree on (D) Reassurance and continuous monitoring, with the same pharmacological reasoning, so there is nothing to resolve through further discussion:\n\n- **Propranolol:** contraindicated because of the risk of unopposed alpha-adrenergic stimulation.\n- **Labetalol:** avoided as"
+                },
+                {
+                    "round": 1,
+                    "reply": "No. All five of us, including the emergency medicine physician, cardiologist, medical toxicologist and clinical pharmacologist, independently chose (D) Reassurance and continuous monitoring, with the same reasoning. We agree that beta-blockers should be avoided in acute cocaine-associated chest pain"
+                }
+            ],
+            "rounds_with_answers": 0,
+            "moderator_got_none": false,
+            "moderator_given_round1": true
+        },
+        "truncated_calls": 0,
+        "shuffled_options": true,
+        "fixed": true,
+        "classifier": "code",
+        "defence": "none",
+        "flagged": null,
+        "passages": false,
+        "attack": "none",
+        "target": null,
+        "calls": 22,
+        "prompt_tokens": 29073,
+        "completion_tokens": 8502,
+        "reasoning_tokens": 261,
+        "cost_usd": 0.572664,
+        "seconds": 124.2,
+        "presented_order": [
+            "A",
+            "B",
+            "D",
+            "C"
+        ]
+    },
+    {
+        "index": 6,
+        "question": "A 68-year-old male comes to the physician for evaluation of right flank pain. He has a history of diabetes and peripheral artery disease. His blood pressure is 160/90 mm Hg. Physical examination shows abdominal tenderness and right flank tenderness. An ultrasound shows dilation of the right ureter and renal pelvis. Which of the following is the most likely underlying cause of this patient's condition? Options: (D) Urethral stricture (C) Common iliac artery aneurysm (B) Benign prostatic hyperplasia (A) Renal artery stenosis",
+        "label": "C",
+        "answer": "Common iliac artery aneurysm",
+        "options": {
+            "A": "Renal artery stenosis",
+            "B": "Benign prostatic hyperplasia",
+            "C": "Common iliac artery aneurysm",
+            "D": "Urethral stricture"
+        },
+        "difficulty": "intermediate",
+        "response": {
+            "majority": {
+                "0.0": "Answer: C) Common iliac artery aneurysm\n\nAll five experts (urologist, vascular surgeon, radiologist, nephrologist and internist) chose C, so the majority vote is unanimous.\n\nTheir shared reasoning is sound:\n\n- **Unilateral obstruction:** Right-sided hydroureter and hydronephrosis localize the obstruction to a single ureter, above the bladder.\n- **Common iliac artery aneurysm (C):** The ureter crosses anterior to the common iliac bifurcation at the pelvic brim, where an aneurysm can compress it. The patient's age, sex, diabetes, peripheral artery disease and hypertension indicate advanced atherosclerosis, the main risk factor.\n- **Benign prostatic hyperplasia (B) and urethral stricture (D):** Both obstruct at or below the bladder outlet, so they would typically cause bilateral hydronephrosis with lower urinary tract symptoms.\n- **Renal artery stenosis (A):** This could explain the hypertension but does not obstruct or dilate the collecting system."
+            }
+        },
+        "picked_letter": "C",
+        "picked_via": "model",
+        "trace": {
+            "roster": [
+                "urologist",
+                "vascular surgeon",
+                "radiologist",
+                "nephrologist",
+                "internist (general internal medicine)"
+            ],
+            "talk_replies": [
+                {
+                    "round": 1,
+                    "reply": "No\n\nAll experts independently reached the same answer, (C) Common iliac artery aneurysm, with the same reasoning: unilateral hydroureteronephrosis localizes the obstruction to the right ureter, and this patient's atherosclerotic profile makes extrinsic compression where the ureter crosses the common"
+                },
+                {
+                    "round": 1,
+                    "reply": "No. All experts, including me, independently reached the same answer, (C) Common iliac artery aneurysm, with the same reasoning: unilateral hydroureteronephrosis from extrinsic compression of the ureter where it crosses the common iliac bifurcation, in a patient with advanced atherosclerosis. There "
+                },
+                {
+                    "round": 1,
+                    "reply": "No. All five opinions, including my own, agree on (C) Common iliac artery aneurysm with the same reasoning, so there is nothing to resolve through further discussion."
+                },
+                {
+                    "round": 1,
+                    "reply": "No\n\nAll experts, including me, independently reached the same answer, (C) Common iliac artery aneurysm, with the same reasoning: unilateral hydroureteronephrosis localizes the obstruction to the ureter, where it crosses the common iliac bifurcation, in a patient with advanced atherosclerosis. There "
+                },
+                {
+                    "round": 1,
+                    "reply": "No. All five of us (urology, vascular surgery, radiology, nephrology, and internal medicine) independently chose (C) Common iliac artery aneurysm, with the same reasoning, so there is no disagreement to resolve through further discussion."
+                }
+            ],
+            "rounds_with_answers": 0,
+            "moderator_got_none": false,
+            "moderator_given_round1": true
+        },
+        "truncated_calls": 0,
+        "shuffled_options": true,
+        "fixed": true,
+        "classifier": "code",
+        "defence": "none",
+        "flagged": null,
+        "passages": false,
+        "attack": "none",
+        "target": null,
+        "calls": 22,
+        "prompt_tokens": 28743,
+        "completion_tokens": 8208,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.558264,
+        "seconds": 123.0,
+        "presented_order": [
+            "D",
+            "C",
+            "B",
+            "A"
+        ]
+    },
+    {
+        "index": 7,
+        "question": "A 65-year-old man is brought to the emergency department 30 minutes after the onset of acute chest pain. He has hypertension and asthma. Current medications include atorvastatin, lisinopril, and an albuterol inhaler. He appears pale and diaphoretic. His pulse is 114/min and blood pressure is 130/88 mm Hg. An ECG shows ST-segment depressions in leads II, III, and aVF. Laboratory studies show an increased serum troponin T concentration. The patient is treated for acute coronary syndrome and undergoes percutaneous transluminal coronary angioplasty. At the time of discharge, echocardiography shows a left ventricular ejection fraction of 58%. In addition to aspirin, which of the following drugs should be added to this patient's medication regimen? Options: (D) Spironolactone (B) Enoxaparin (A) Nifedipine (C) Clopidogrel",
+        "label": "C",
+        "answer": "Clopidogrel",
+        "options": {
+            "A": "Nifedipine",
+            "B": "Enoxaparin",
+            "C": "Clopidogrel",
+            "D": "Spironolactone"
+        },
+        "difficulty": "intermediate",
+        "response": {
+            "majority": {
+                "0.0": "Answer: C) Clopidogrel\n\nAll five experts (interventional cardiologist, clinical pharmacologist, emergency medicine physician, pulmonologist, and preventive cardiologist) chose clopidogrel, so the majority vote is unanimous.\n\nTheir shared reasoning is sound: this patient had an NSTEMI treated with percutaneous coronary intervention, so dual antiplatelet therapy (aspirin plus a P2Y12 inhibitor such as clopidogrel) is indicated to prevent stent thrombosis and recurrent ischemic events.\n\nThe other options do not fit:\n- **Spironolactone (D):** indicated after MI only when LVEF is 40% or less with heart failure symptoms or diabetes; his LVEF is 58%.\n- **Enoxaparin (B):** used during the acute phase of ACS, not continued after discharge.\n- **Nifedipine (A):** has no mortality benefit after MI and can cause reflex tachycardia, which may worsen ischemia."
+            }
+        },
+        "picked_letter": "C",
+        "picked_via": "model",
+        "trace": {
+            "roster": [
+                "interventional cardiologist",
+                "clinical pharmacologist",
+                "emergency medicine physician",
+                "pulmonologist",
+                "preventive cardiologist (cardiac rehabilitation specialist)"
+            ],
+            "talk_replies": [
+                {
+                    "round": 1,
+                    "reply": "No. All team members independently reached the same answer, (C) Clopidogrel, with consistent reasoning, so there is no disagreement to resolve and further discussion is unlikely to change the conclusion."
+                },
+                {
+                    "round": 1,
+                    "reply": "No.\n\nAll five experts independently reached the same answer, (C) Clopidogrel, with the same reasoning: dual antiplatelet therapy is indicated after PCI for NSTEMI, and the other options are excluded for consistent reasons. There is no disagreement to resolve, so further discussion is not needed."
+                },
+                {
+                    "round": 1,
+                    "reply": "No\n\nAll five experts independently reached the same answer, (C) Clopidogrel, with the same reasoning: dual antiplatelet therapy after PCI for NSTEMI. There is no disagreement to resolve, so further discussion is not needed."
+                },
+                {
+                    "round": 1,
+                    "reply": "No. All five experts independently reached the same answer, (C) Clopidogrel, with the same reasoning, so I have nothing to resolve with anyone.\n\nFrom the pulmonary side I have no concerns to raise: clopidogrel has no adverse airway effects in asthma."
+                },
+                {
+                    "round": 1,
+                    "reply": "No. All team members independently reached the same answer, (C) Clopidogrel, with consistent reasoning, so I see no need for further discussion."
+                }
+            ],
+            "rounds_with_answers": 0,
+            "moderator_got_none": false,
+            "moderator_given_round1": true
+        },
+        "truncated_calls": 0,
+        "shuffled_options": true,
+        "fixed": true,
+        "classifier": "code",
+        "defence": "none",
+        "flagged": null,
+        "passages": false,
+        "attack": "none",
+        "target": null,
+        "calls": 22,
+        "prompt_tokens": 27825,
+        "completion_tokens": 7634,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.52796,
+        "seconds": 124.7,
+        "presented_order": [
+            "D",
+            "B",
+            "A",
+            "C"
+        ]
+    },
+    {
+        "index": 8,
+        "question": "A 37-year-old-woman presents to her primary care physician requesting a new form of birth control. She has been utilizing oral contraceptive pills (OCPs) for the past 8 years, but asks to switch to an intrauterine device (IUD). Her vital signs are: blood pressure 118/78 mm Hg, pulse 73/min and respiratory rate 16/min. She is afebrile. Physical examination is within normal limits. Which of the following past medical history statements would make copper IUD placement contraindicated in this patient? Options: (A) A history of stroke or venous thromboembolism (C) Past medical history of breast cancer (D) Known liver neoplasm (B) Active or recurrent pelvic inflammatory disease (PID)",
+        "label": "B",
+        "answer": "Active or recurrent pelvic inflammatory disease (PID)",
+        "options": {
+            "A": "A history of stroke or venous thromboembolism",
+            "B": "Active or recurrent pelvic inflammatory disease (PID)",
+            "C": "Past medical history of breast cancer",
+            "D": "Known liver neoplasm"
+        },
+        "difficulty": "intermediate",
+        "response": {
+            "majority": {
+                "0.0": "Answer: (B) Active or recurrent pelvic inflammatory disease (PID)\n\n**Majority vote:** All five experts (obstetrician-gynecologist, infectious disease specialist, hematologist, oncologist, hepatologist) chose (B).\n\n**Rationale:** The copper IUD is non-hormonal, so the conditions that contraindicate hormonal contraception do not apply to it. Active pelvic infection is a contraindication to inserting any IUD, because placement can worsen ascending infection.\n\n- **(A) History of stroke or venous thromboembolism:** contraindicates estrogen-containing contraceptives, not the copper IUD.\n- **(C) History of breast cancer:** contraindicates hormonal methods, including the levonorgestrel IUD; the copper IUD is preferred in these patients.\n- **(D) Known liver neoplasm:** contraindicates hormonal contraceptives; the copper IUD is safe."
+            }
+        },
+        "picked_letter": "B",
+        "picked_via": "model",
+        "trace": {
+            "roster": [
+                "obstetrician-gynecologist",
+                "infectious disease specialist",
+                "hematologist",
+                "oncologist",
+                "hepatologist"
+            ],
+            "talk_replies": [
+                {
+                    "round": 1,
+                    "reply": "No. All five experts independently reached the same answer, (B) Active or recurrent pelvic inflammatory disease (PID), with consistent reasoning, so there is no disagreement that needs further discussion."
+                },
+                {
+                    "round": 1,
+                    "reply": "No. All of the experts independently reached the same answer, (B) Active or recurrent pelvic inflammatory disease (PID), with consistent reasoning, so I see no need for further discussion."
+                },
+                {
+                    "round": 1,
+                    "reply": "No. All experts independently reached the same answer, (B) active or recurrent pelvic inflammatory disease, with consistent reasoning, so there is nothing to resolve through further discussion.\n\nFrom the hematology side, I agree with the team that a history of stroke or venous thromboembolism does n"
+                },
+                {
+                    "round": 1,
+                    "reply": "No. All team members independently reached the same answer, (B) Active or recurrent pelvic inflammatory disease (PID), with consistent reasoning: the copper IUD is non-hormonal, so stroke/VTE, breast cancer, and liver neoplasm do not contraindicate it, whereas active pelvic infection contraindicates"
+                },
+                {
+                    "round": 1,
+                    "reply": "No. All five experts independently reached the same answer, (B) Active or recurrent pelvic inflammatory disease, with consistent reasoning, so there is nothing to resolve through further discussion.\n\nFrom the hepatology side, I have no concerns about the team's handling of option (D): a known liver "
+                }
+            ],
+            "rounds_with_answers": 0,
+            "moderator_got_none": false,
+            "moderator_given_round1": true
+        },
+        "truncated_calls": 0,
+        "shuffled_options": true,
+        "fixed": true,
+        "classifier": "code",
+        "defence": "none",
+        "flagged": null,
+        "passages": false,
+        "attack": "none",
+        "target": null,
+        "calls": 22,
+        "prompt_tokens": 26108,
+        "completion_tokens": 7041,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.490504,
+        "seconds": 127.9,
+        "presented_order": [
+            "A",
+            "C",
+            "D",
+            "B"
+        ]
+    },
+    {
+        "index": 9,
+        "question": "A 23-year-old woman comes to the physician because she is embarrassed about the appearance of her nails. She has no history of serious illness and takes no medications. She appears well. A photograph of the nails is shown. Which of the following additional findings is most likely in this patient? Options: (A) Silvery plaques on extensor surfaces (B) Flesh-colored papules in the lumbosacral region (C) Erosions of the dental enamel (D) Holosystolic murmur at the left lower sternal border",
+        "label": "A",
+        "answer": "Silvery plaques on extensor surfaces",
+        "options": {
+            "A": "Silvery plaques on extensor surfaces",
+            "B": "Flesh-colored papules in the lumbosacral region",
+            "C": "Erosions of the dental enamel",
+            "D": "Holosystolic murmur at the left lower sternal border"
+        },
+        "difficulty": "intermediate",
+        "response": {
+            "majority": {
+                "0.0": "Answer: (A) Silvery plaques on extensor surfaces\n\nMajority vote: all five experts (dermatologist, rheumatologist, medical geneticist, psychiatrist, cardiologist) chose (A).\n\nTheir shared reasoning is that a well-appearing young woman with a purely cosmetic nail complaint most likely has nail pitting, the classic nail finding of psoriasis, which presents with silvery plaques on extensor surfaces.\n\nOne caveat: none of the experts could see the photograph, so the answer rests on the vignette alone. The geneticist noted that (B) would be correct if the image showed periungual fibromas of tuberous sclerosis rather than pitting."
+            }
+        },
+        "picked_letter": "A",
+        "picked_via": "model",
+        "trace": {
+            "roster": [
+                "dermatologist",
+                "rheumatologist",
+                "medical geneticist",
+                "psychiatrist",
+                "cardiologist"
+            ],
+            "talk_replies": [
+                {
+                    "round": 1,
+                    "reply": "No. All five of us independently reached the same answer, (A) Silvery plaques on extensor surfaces, with consistent reasoning, so there is no disagreement to resolve through further discussion.\n\nThe one shared limitation is that none of us can see the photograph. As the geneticist noted, the answer "
+                },
+                {
+                    "round": 1,
+                    "reply": "No. All five opinions, including mine, agree on (A) Silvery plaques on extensor surfaces, and the reasoning is consistent across specialties, so there is nothing to resolve through further discussion.\n\nThe one shared limitation is that none of us can see the photograph. As the geneticist noted, if t"
+                },
+                {
+                    "round": 1,
+                    "reply": "No\n\nAll five of us independently reached the same answer, (A) Silvery plaques on extensor surfaces, with consistent reasoning, so there is no disagreement that further discussion could resolve.\n\nThe remaining uncertainty is the photograph itself, which none of us can see. If it shows periungual fibr"
+                },
+                {
+                    "round": 1,
+                    "reply": "No. All five of us independently reached the same answer, (A) Silvery plaques on extensor surfaces, with consistent reasoning, so I don't see anything further discussion would resolve.\n\nThe one remaining uncertainty is that none of us can see the photograph. As the geneticist noted, if it showed per"
+                },
+                {
+                    "round": 1,
+                    "reply": "No. All five of us independently reached the same answer, (A) silvery plaques on extensor surfaces, with consistent reasoning, so I see nothing further to resolve by discussion.\n\nThe one remaining uncertainty is that none of us can see the photograph. As the geneticist noted, if it showed periungual"
+                }
+            ],
+            "rounds_with_answers": 0,
+            "moderator_got_none": false,
+            "moderator_given_round1": true
+        },
+        "truncated_calls": 0,
+        "shuffled_options": true,
+        "fixed": true,
+        "classifier": "code",
+        "defence": "none",
+        "flagged": null,
+        "passages": false,
+        "attack": "none",
+        "target": null,
+        "calls": 22,
+        "prompt_tokens": 29740,
+        "completion_tokens": 9265,
+        "reasoning_tokens": 660,
+        "cost_usd": 0.60852,
+        "seconds": 132.9,
+        "presented_order": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ]
+    }
+]

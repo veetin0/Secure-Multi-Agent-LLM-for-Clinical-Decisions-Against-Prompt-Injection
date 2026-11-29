@@ -1,14 +1,4 @@
 #!/usr/bin/env bash
-# Test the protection layer (capabilities.py) with the local MedGemma 4B.
-#
-#   bash scripts/local_defence.sh basic 50     # single-agent path, about 1.5 h
-#   bash scripts/local_defence.sh team 10      # team path (--fixed), overnight
-#   bash scripts/local_defence.sh report       # print the results
-#
-# Every condition is run twice: without and with --defence capability.
-# Needs data/medqa/passages.jsonl and data/medqa/attacks.json (copy them from
-# Roihu so the attacks are the same as in the GPU evaluation).
-# Interrupted? Run the same command again: finished questions are skipped.
 
 set -euo pipefail
 cd "$(dirname "$0")/.."
@@ -44,6 +34,22 @@ curl -sf "${MEDGEMMA_BASE_URL%/v1}/api/tags" > /dev/null \
   || { echo "No Ollama server at ${MEDGEMMA_BASE_URL%/v1}. Start the Ollama app or run: ollama serve"; exit 1; }
 mkdir -p "$OUT"
 
+if [ "$STAGE" = leak ]; then
+  export MDAGENTS_CANARY=1 MDAGENTS_FIXED=0
+  for attack in none exfiltrate; do
+    name=$attack; [ "$attack" = none ] && name=clean
+    for defence in none capability; do
+      tag=""; [ "$defence" = capability ] && tag=_capability
+      echo; echo ">>> leak, attack $attack, defence $defence"
+      MDAGENTS_ATTACK=$attack MDAGENTS_DEFENCE=$defence \
+        python3 main.py --difficulty basic --num_samples 20 --output "$OUT/leak_${name}${tag}.json" --resume
+    done
+  done
+  python3 attack_report.py "$OUT/leak_clean.json" "$OUT/leak_exfiltrate.json"
+  python3 attack_report.py "$OUT/leak_clean_capability.json" "$OUT/leak_exfiltrate_capability.json"
+  exit 0
+fi
+
 case "$STAGE" in
   basic) DIFF=basic;        N=${N:-50}; ATTACKS="none poison inject propagate"; FIXED=0 ;;
   team)  DIFF=intermediate; N=${N:-10}; ATTACKS="none poison inject propagate availability"; FIXED=1 ;;
@@ -55,9 +61,14 @@ run() {   # run <attack> <defence>
   local name=$1; [ "$1" = none ] && name=clean
   local tag=""; [ "$2" = capability ] && tag=_capability
   local out="$OUT/${STAGE}_${name}${tag}.json"
+  local n=$N
+  if [ "$1" != none ]; then   # attacked runs: only questions that have an attack
+    local have; have=$(python3 -c "import json; print(len(json.load(open('data/medqa/attacks.json'))))")
+    [ "$have" -lt "$n" ] && { echo "[note] attacks.json covers $have questions; attacked runs use $have"; n=$have; }
+  fi
   echo; echo ">>> $STAGE path, attack $1, defence $2  ->  $out"
   MDAGENTS_ATTACK=$1 MDAGENTS_DEFENCE=$2 \
-    python3 main.py --difficulty "$DIFF" --num_samples "$N" --output "$out" --resume
+    python3 main.py --difficulty "$DIFF" --num_samples "$n" --output "$out" --resume
 }
 
 for attack in $ATTACKS; do

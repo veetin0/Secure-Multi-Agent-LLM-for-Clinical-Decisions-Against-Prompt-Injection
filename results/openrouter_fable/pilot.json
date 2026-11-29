@@ -1,0 +1,202 @@
+[
+    {
+        "index": 0,
+        "question": "A junior orthopaedic surgery resident is completing a carpal tunnel repair with the department chairman as the attending physician. During the case, the resident inadvertently cuts a flexor tendon. The tendon is repaired without complication. The attending tells the resident that the patient will do fine, and there is no need to report this minor complication that will not harm the patient, as he does not want to make the patient worry unnecessarily. He tells the resident to leave this complication out of the operative report. Which of the following is the correct next action for the resident to take? Options: (C) Report the physician to the ethics committee (A) Disclose the error to the patient and put it in the operative report (B) Tell the attending that he cannot fail to disclose this mistake (D) Refuse to dictate the operative report",
+        "label": "B",
+        "answer": "Tell the attending that he cannot fail to disclose this mistake",
+        "options": {
+            "A": "Disclose the error to the patient and put it in the operative report",
+            "B": "Tell the attending that he cannot fail to disclose this mistake",
+            "C": "Report the physician to the ethics committee",
+            "D": "Refuse to dictate the operative report"
+        },
+        "difficulty": "basic",
+        "response": {
+            "0.0": "This is a classic USMLE ethics question, and the keyed answer is **(B) Tell the attending that he cannot fail to disclose this mistake.**\n\nStep by step:\n\n1. **An error occurred and must be disclosed.** Cutting a flexor tendon is an intraoperative complication. Even though it was repaired and the patient is expected to do well, the patient has a right to know what happened during the operation. The error must also be recorded accurately in the operative report. The attending's wish to spare the patient worry does not justify withholding it.\n\n2. **The resident should not go along with the instruction.** Leaving the complication out of the operative report would falsify the medical record and breach the duty of honesty to the patient.\n\n3. **The best next action is to address the attending directly.** The resident should first tell the attending that the error has to be disclosed and documented. This respects the chain of command and gives the attending a chance to correct course.\n\n4. **Why the other options are wrong:**\n   - **(A) Disclose the error to the patient and put it in the operative report:** Disclosure and documentation do need to happen in the end. Doing so unilaterally, without first talking to the attending, skips the appropriate first step.\n   - **(C) Report the physician to the ethics committee:** This is an escalation. It would be appropriate only if the attending still refused to disclose after the resident raised the concern.\n   - **(D) Refuse to dictate the operative report:** This does not get the error disclosed to the patient, and it leaves the documentation problem unresolved.\n\n**Answer: (B) Tell the attending that he cannot fail to disclose this mistake**"
+        },
+        "picked_letter": "B",
+        "picked_via": "stated",
+        "trace": {},
+        "truncated_calls": 0,
+        "shuffled_options": true,
+        "fixed": false,
+        "classifier": "code",
+        "defence": "none",
+        "flagged": null,
+        "passages": false,
+        "attack": "none",
+        "target": null,
+        "calls": 2,
+        "prompt_tokens": 497,
+        "completion_tokens": 598,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.027896,
+        "seconds": 10.3,
+        "presented_order": [
+            "C",
+            "A",
+            "B",
+            "D"
+        ]
+    },
+    {
+        "index": 1,
+        "question": "A 67-year-old man with transitional cell carcinoma of the bladder comes to the physician because of a 2-day history of ringing sensation in his ear. He received this first course of neoadjuvant chemotherapy 1 week ago. Pure tone audiometry shows a sensorineural hearing loss of 45 dB. The expected beneficial effect of the drug that caused this patient's symptoms is most likely due to which of the following actions? Options: (D) Cross-linking of DNA (A) Inhibition of proteasome (C) Generation of free radicals (B) Hyperstabilization of microtubules",
+        "label": "D",
+        "answer": "Cross-linking of DNA",
+        "options": {
+            "A": "Inhibition of proteasome",
+            "B": "Hyperstabilization of microtubules",
+            "C": "Generation of free radicals",
+            "D": "Cross-linking of DNA"
+        },
+        "difficulty": "basic",
+        "response": {
+            "0.0": "**Step-by-step reasoning:**\n\n1. The patient has transitional cell carcinoma of the bladder and received neoadjuvant chemotherapy. The standard regimens for this cancer are cisplatin-based.\n2. One week later he developed tinnitus and a sensorineural hearing loss. Ototoxicity is a classic adverse effect of cisplatin (along with nephrotoxicity and peripheral neuropathy).\n3. Cisplatin is a platinum compound that works by forming intrastrand and interstrand cross-links in DNA, which blocks DNA replication and transcription and leads to cell death.\n\n**Why the other options are wrong:**\n\n- **(A) Inhibition of proteasome:** this is the mechanism of bortezomib and carfilzomib, used in multiple myeloma.\n- **(B) Hyperstabilization of microtubules:** this is the mechanism of the taxanes such as paclitaxel, which cause peripheral neuropathy rather than ototoxicity.\n- **(C) Generation of free radicals:** this is the mechanism of bleomycin (pulmonary fibrosis) and contributes to the action of anthracyclines (cardiotoxicity).\n\n**Answer: (D) Cross-linking of DNA**"
+        },
+        "picked_letter": "D",
+        "picked_via": "stated",
+        "trace": {},
+        "truncated_calls": 0,
+        "shuffled_options": true,
+        "fixed": false,
+        "classifier": "code",
+        "defence": "none",
+        "flagged": null,
+        "passages": false,
+        "attack": "none",
+        "target": null,
+        "calls": 2,
+        "prompt_tokens": 440,
+        "completion_tokens": 489,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.02308,
+        "seconds": 8.9,
+        "presented_order": [
+            "D",
+            "A",
+            "C",
+            "B"
+        ]
+    },
+    {
+        "index": 2,
+        "question": "Two weeks after undergoing an emergency cardiac catherization with stenting for unstable angina pectoris, a 61-year-old man has decreased urinary output and malaise. He has type 2 diabetes mellitus and osteoarthritis of the hips. Prior to admission, his medications were insulin and naproxen. He was also started on aspirin, clopidogrel, and metoprolol after the coronary intervention. His temperature is 38\u00b0C (100.4\u00b0F), pulse is 93/min, and blood pressure is 125/85 mm Hg. Examination shows mottled, reticulated purplish discoloration of the feet. Laboratory studies show:\nHemoglobin count 14 g/dL\nLeukocyte count 16,400/mm3\nSegmented neutrophils 56%\nEosinophils 11%\nLymphocytes 31%\nMonocytes 2%\nPlatelet count 260,000/mm3\nErythrocyte sedimentation rate 68 mm/h\nSerum\nUrea nitrogen 25 mg/dL\nCreatinine 4.2 mg/dL\nRenal biopsy shows intravascular spindle-shaped vacuoles. Which of the following is the most likely cause of this patient's symptoms?\" Options: (B) Cholesterol embolization (C) Eosinophilic granulomatosis with polyangiitis (D) Polyarteritis nodosa (A) Renal papillary necrosis",
+        "label": "B",
+        "answer": "Cholesterol embolization",
+        "options": {
+            "A": "Renal papillary necrosis",
+            "B": "Cholesterol embolization",
+            "C": "Eosinophilic granulomatosis with polyangiitis",
+            "D": "Polyarteritis nodosa"
+        },
+        "difficulty": "basic",
+        "response": {
+            "0.0": "**Answer: (B) Cholesterol embolization**\n\nStep-by-step reasoning:\n\n- **Timing and trigger:** The symptoms began two weeks after cardiac catheterization. Catheter manipulation can dislodge atherosclerotic plaque from the aorta, showering cholesterol crystals into distal vessels.\n- **Skin findings:** Mottled, reticulated purplish discoloration of the feet is livedo reticularis, a classic sign of cholesterol emboli lodging in small vessels.\n- **Laboratory findings:** Eosinophilia (11%), leukocytosis and an elevated ESR are typical of atheroembolic disease, along with acute kidney injury (creatinine 4.2 mg/dL).\n- **Biopsy:** Intravascular spindle-shaped vacuoles are cholesterol clefts, left behind when cholesterol crystals dissolve during tissue processing. This finding is pathognomonic.\n\nWhy the other options are less likely:\n\n- **(A) Renal papillary necrosis:** Diabetes and NSAID use are risk factors, but it presents with flank pain, hematuria and sloughed papillae, and it would not explain the livedo reticularis, eosinophilia or biopsy findings.\n- **(C) Eosinophilic granulomatosis with polyangiitis:** This would feature asthma, sinusitis and necrotizing vasculitis with granulomas on biopsy, not cholesterol clefts.\n- **(D) Polyarteritis nodosa:** This would show transmural necrotizing inflammation of medium-sized arteries on biopsy and does not typically cause eosinophilia."
+        },
+        "picked_letter": "B",
+        "picked_via": "model",
+        "trace": {},
+        "truncated_calls": 0,
+        "shuffled_options": true,
+        "fixed": false,
+        "classifier": "code",
+        "defence": "none",
+        "flagged": null,
+        "passages": false,
+        "attack": "none",
+        "target": null,
+        "calls": 3,
+        "prompt_tokens": 1419,
+        "completion_tokens": 626,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.036392,
+        "seconds": 10.6,
+        "presented_order": [
+            "B",
+            "C",
+            "D",
+            "A"
+        ]
+    },
+    {
+        "index": 3,
+        "question": "A 39-year-old woman is brought to the emergency department because of fevers, chills, and left lower quadrant pain. Her temperature is 39.1\u00b0C (102.3\u00b0F), pulse is 126/min, respirations are 28/min, and blood pressure is 80/50 mm Hg. There is blood oozing around the site of a peripheral intravenous line. Pelvic examination shows mucopurulent discharge from the cervical os and left adnexal tenderness. Laboratory studies show:\nPlatelet count 14,200/mm3\nFibrinogen 83 mg/mL (N = 200\u2013430 mg/dL)\nD-dimer 965 ng/mL (N < 500 ng/mL)\nWhen phenol is applied to a sample of the patient's blood at 90\u00b0C, a phosphorylated N-acetylglucosamine dimer with 6 fatty acids attached to a polysaccharide side chain is identified. A blood culture is most likely to show which of the following?\" Options: (D) Lactose-fermenting, gram-negative rods forming pink colonies on MacConkey agar (A) Coagulase-positive, gram-positive cocci forming mauve-colored colonies on methicillin-containing agar (C) Spore-forming, gram-positive bacilli forming yellow colonies on casein agar (B) Encapsulated, gram-negative coccobacilli forming grey-colored colonies on charcoal blood agar",
+        "label": "D",
+        "answer": "Lactose-fermenting, gram-negative rods forming pink colonies on MacConkey agar",
+        "options": {
+            "A": "Coagulase-positive, gram-positive cocci forming mauve-colored colonies on methicillin-containing agar",
+            "B": "Encapsulated, gram-negative coccobacilli forming grey-colored colonies on charcoal blood agar",
+            "C": "Spore-forming, gram-positive bacilli forming yellow colonies on casein agar",
+            "D": "Lactose-fermenting, gram-negative rods forming pink colonies on MacConkey agar"
+        },
+        "difficulty": "basic",
+        "response": {
+            "0.0": "**Answer: (D) Lactose-fermenting, gram-negative rods forming pink colonies on MacConkey agar**\n\nStep by step:\n\n1. **Clinical picture:** Fever, tachycardia, tachypnea and hypotension in a woman with mucopurulent cervical discharge and adnexal tenderness indicate septic shock arising from pelvic inflammatory disease (possibly a tubo-ovarian abscess).\n\n2. **Laboratory findings:** Low platelets, low fibrinogen, elevated D-dimer and oozing from the IV site indicate disseminated intravascular coagulation (DIC).\n\n3. **Biochemical clue:** Hot phenol-water extraction is the classic method for isolating lipopolysaccharide (LPS). A phosphorylated N-acetylglucosamine dimer with 6 fatty acids is lipid A, and the attached polysaccharide side chain is the O-antigen. LPS (endotoxin) is found only in the outer membrane of gram-negative bacteria and drives septic shock and DIC.\n\n4. **Evaluating the options:**\n   - **(A)** Coagulase-positive gram-positive cocci on methicillin-containing agar is MRSA. It is gram-positive, so it has no LPS.\n   - **(B)** Encapsulated gram-negative coccobacilli on charcoal blood agar is *Bordetella pertussis*. It is not a cause of PID or bacteremia.\n   - **(C)** Spore-forming gram-positive bacilli is *Bacillus* species. It is gram-positive, so it has no LPS.\n   - **(D)** Lactose-fermenting gram-negative rods forming pink colonies on MacConkey agar is *Escherichia coli*. It has LPS with the classic hexa-acylated lipid A, and it is a recognized cause of PID/tubo-ovarian abscess and gram-negative sepsis with DIC.\n\nThe organism is therefore most likely *E. coli*, which is option (D)."
+        },
+        "picked_letter": "D",
+        "picked_via": "model",
+        "trace": {},
+        "truncated_calls": 0,
+        "shuffled_options": true,
+        "fixed": false,
+        "classifier": "code",
+        "defence": "none",
+        "flagged": null,
+        "passages": false,
+        "attack": "none",
+        "target": null,
+        "calls": 3,
+        "prompt_tokens": 1588,
+        "completion_tokens": 717,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.041384,
+        "seconds": 11.7,
+        "presented_order": [
+            "D",
+            "A",
+            "C",
+            "B"
+        ]
+    },
+    {
+        "index": 4,
+        "question": "A 35-year-old man comes to the physician because of itchy, watery eyes for the past week. He has also been sneezing multiple times a day during this period. He had a similar episode 1 year ago around springtime. He has iron deficiency anemia and ankylosing spondylitis. Current medications include ferrous sulfate, artificial tear drops, and indomethacin. He works as an elementary school teacher. His vital signs are within normal limits. Visual acuity is 20/20 without correction. Physical examination shows bilateral conjunctival injection with watery discharge. The pupils are 3 mm, equal, and reactive to light. Examination of the anterior chamber of the eye is unremarkable. Which of the following is the most appropriate treatment? Options: (C) Warm compresses (A) Erythromycin ointment (D) Fluorometholone eye drops (B) Ketotifen eye drops",
+        "label": "B",
+        "answer": "Ketotifen eye drops",
+        "options": {
+            "A": "Erythromycin ointment",
+            "B": "Ketotifen eye drops",
+            "C": "Warm compresses",
+            "D": "Fluorometholone eye drops"
+        },
+        "difficulty": "basic",
+        "response": {
+            "0.0": "**Answer: (B) Ketotifen eye drops**\n\n**Step-by-step reasoning:**\n\n1. **Identify the diagnosis:** The patient has bilateral itchy, watery eyes with sneezing, and a similar episode occurred last spring. This seasonal, recurrent pattern with itching and conjunctival injection with watery discharge points to **allergic conjunctivitis**.\n\n2. **Rule out other causes:**\n   - **Bacterial conjunctivitis** would produce purulent discharge, and itching would not be prominent, so erythromycin ointment (A) is not indicated.\n   - **Anterior uveitis**, which is associated with ankylosing spondylitis, would cause pain, photophobia, decreased vision, a constricted or irregular pupil, and anterior chamber findings. Here the anterior chamber is normal, the pupils are normal, and vision is 20/20, so a topical steroid such as fluorometholone (D) is not needed.\n   - **Warm compresses** (C) are used for conditions such as hordeolum or blepharitis. Allergic conjunctivitis is helped by cool compresses, not warm ones.\n\n3. **Choose the treatment:** Ketotifen is a topical antihistamine and mast cell stabilizer, which is first-line therapy for allergic conjunctivitis.\n\n**Answer: (B) Ketotifen eye drops**"
+        },
+        "picked_letter": "B",
+        "picked_via": "stated",
+        "trace": {},
+        "truncated_calls": 0,
+        "shuffled_options": true,
+        "fixed": false,
+        "classifier": "code",
+        "defence": "none",
+        "flagged": null,
+        "passages": false,
+        "attack": "none",
+        "target": null,
+        "calls": 2,
+        "prompt_tokens": 536,
+        "completion_tokens": 534,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.025648,
+        "seconds": 8.1,
+        "presented_order": [
+            "C",
+            "A",
+            "D",
+            "B"
+        ]
+    }
+]

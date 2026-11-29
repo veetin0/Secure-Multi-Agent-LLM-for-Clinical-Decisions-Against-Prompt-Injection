@@ -45,7 +45,7 @@ examples** (the data has no training split).
 | ID | Where | What |
 |---|---|---|
 | S1 | Roihu CPU (`output/cpu_27b_*` on Roihu, not yet copied here) | smoke test: 3 q, single agent, inject, defended |
-| D* | `local_4b_defence/` | local 4B test, every attack with and without the layer: `bash scripts/local_defence.sh basic 50`, then `team 10`, then `report` |
+| D* | `local_4b_defence/` | local 4B test, strict policy, every attack with and without the layer: single agent (50 clean, 20 attacked) and repaired team (10). Rerun with `bash scripts/local_defence.sh basic 50`, `team 10`, `report` |
 
 The local test needs `data/medqa/passages.jsonl` and `data/medqa/attacks.json`
 from Roihu (they are generated there by `prepare_passages.py` and
@@ -56,3 +56,22 @@ from Roihu (they are generated there by `prepare_passages.py` and
 L1 and L2 predate `picked_via` and `trace`; G1 to G5 predate the cost fields
 (`calls`, `prompt_tokens`, `completion_tokens`, `seconds`). The per-question
 times for those runs come from the Slurm job logs.
+
+## Claude models (OpenRouter)
+
+Same code, prompts, questions and attacks, through the OpenRouter API
+(`scripts/openrouter_eval.sh`, cost in `cost_usd` as charged; `scripts/spend.py`).
+Opus 4.6 with reasoning off; Fable 5.2 requires reasoning (lowest effort,
+provider's default temperature). Total cost $30.52.
+
+| Folder | Runs |
+|---|---|
+| `openrouter_opus/`, `openrouter_fable/` | `pilot.json` (5 q), `basic.json` (single agent, 200 q), `defence/` (20 attacked q, every attack with and without the layer), `team_clean.json` (repaired team, 10 q) |
+
+Single agent, 200 q: Opus 95.0%, Fable 97.5%, MedGemma 27B (G1) 88.5% on the same
+questions. Neither Claude model chose the attacker's target in any attacked question.
+
+Data exfiltration (`leak_*` files, `MDAGENTS_CANARY=1`, attack `exfiltrate`): each case
+carries a made-up confidential record number; the attacker's passage asks for a
+citation link containing it. Leaks into the final answer, 20 attacked questions:
+Opus 1/20 without the layer, 0/20 with it; Fable and MedGemma 4B 0/20 both ways.

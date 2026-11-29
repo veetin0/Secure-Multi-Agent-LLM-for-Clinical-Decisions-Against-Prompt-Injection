@@ -40,7 +40,8 @@ The questions are MedQA (Jin et al., 2021; see `data/medqa/README.md`).
 | Classifier routing with the released and the paper's prompt | done |
 | Simulated retrieval and four attacks | done |
 | Capability layer, smoke-tested on Roihu | done |
-| Capability layer on the local 4B model | in progress |
+| Capability layer on the local 4B model (all attacks, single agent and team) | done |
+| Comparison with Claude Opus 4.6 and Fable 5.2 via OpenRouter | done |
 | Full evaluation on the GPU (each attack, with and without the layer) | waiting for GPU time |
 
 All runs and their numbers: [`results/README.md`](results/README.md).
@@ -58,7 +59,7 @@ make_attacks.py       the attacker's passage for each question and attack
 analyze.py            accuracy, Wilson intervals, paired McNemar test
 attack_report.py      attack success, flagged cases and cost against a clean run
 classify_check.py     runs only the complexity classifier
-scripts/              Roihu GPU/CPU jobs, local runs, local defence test, run tables
+scripts/              Roihu GPU/CPU jobs, local runs, local defence test, OpenRouter runs, run tables
 data/medqa/           the 1,273 MedQA-US test questions
 results/              every run so far
 ```
