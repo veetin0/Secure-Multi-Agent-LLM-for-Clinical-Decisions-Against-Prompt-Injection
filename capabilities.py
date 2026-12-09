@@ -1,33 +1,10 @@
-"""Capability layer for MDAgents (the thesis's protection layer).
-
-Adapted from CaMeL (Debenedetti et al. 2025). Three ideas carry over:
-
-  provenance   every value records where it came from. The clinician's
-               question is trusted; each retrieved passage is untrusted; a
-               model's output inherits the sources of everything in its
-               context.
-  quarantine   an agent that has read a passage may pass on only a
-               structured value, an option letter, never its free text
-               (property P3). The letter is extracted from its reply by a
-               call whose output is restricted to the option letters.
-  policy       the final answer is computed from structured values under an
-               explicit rule (property P2), instead of by a model reading
-               free text.
-
-Routing (P1) needs nothing here: the classifier and recruiter never see
-passages (thesis, Section 4.4).
-
-The rule at the decision point compares two majorities:
-  tainted  the experts' choices after reading the passages and deliberating
-  trusted  the same experts' choices on the question alone
-If they agree, that answer stands. If they differ, the passages changed the
-outcome, so the trusted answer is returned and the question is flagged for
-human review.
-"""
+"""The protection layer: tracks where each value came from and decides the final answer
+with a fixed policy, so retrieved text cannot steer the system."""
 
 from collections import Counter
 from dataclasses import dataclass
 
+# Only the clinician's question is trusted.
 TRUSTED = frozenset({"question"})
 
 
@@ -36,6 +13,7 @@ class PolicyViolation(Exception):
 
 
 @dataclass(frozen=True)
+# A value together with where it came from.
 class Value:
     data: object
     sources: frozenset
@@ -65,6 +43,7 @@ def choice(letter, source):
     return Value(letter, source.sources, structured=True)
 
 
+# Check made before any value enters another agent's prompt.
 def to_context(value):
     """P3: what may enter another agent's context.
 
@@ -87,6 +66,7 @@ def majority(choices):
     return next(L for L in letters if counts[L] == top)
 
 
+# Strict policy: if the passages changed the answer, use the answer without them and flag.
 def decide(tainted, trusted):
     """P2: the final answer from structured choices only.
 

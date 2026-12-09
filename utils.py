@@ -1,3 +1,6 @@
+"""The MDAgents framework: the agents, the complexity classifier and the three answering paths
+(single agent, expert team, multiple teams), with the protection layer built in."""
+
 import os
 import json
 import random
@@ -32,6 +35,7 @@ except Exception:
 from openai import OpenAI
 import medgemma_backend as mg
 
+# Settings shared with main.py, set once per run.
 SHUFFLE_OPTIONS = True
 
 TRACE = {}
@@ -89,10 +93,12 @@ def paper_difficulty(medical_agent, response):
 PASSAGES = None
 MARKER = None
 
+# Protection layer on/off and the options of the current question.
 DEFENCE = False
 OPTIONS = None
 
 
+# --- Helpers used by the protection layer ---
 def extract_choice(text, *context):
     """Quarantined extraction: free text -> an option letter with provenance.
 
@@ -133,6 +139,7 @@ def note_marker(where, text):
     if MARKER and MARKER.lower() in str(text).lower():
         TRACE.setdefault('marker_seen', []).append(where)
 
+# One LLM agent: a role (system prompt) plus its own conversation history.
 class Agent:
     def __init__(self, instruction, role, examplers=None, model_info='gpt-4o-mini', img_path=None):
         self.instruction = instruction
@@ -159,6 +166,7 @@ class Agent:
                     self.messages.append({"role": "user", "content": exampler['question']})
                     self.messages.append({"role": "assistant", "content": exampler['answer'] + "\n\n" + exampler['reason']})
 
+    # Send a message and keep the reply in the history.
     def chat(self, message, img_path=None, chat_mode=True):
         if mg.is_medgemma(self.model_info):
             self.messages.append({"role": "user", "content": message})
@@ -229,6 +237,7 @@ class Agent:
                 responses += chunk.text + "\n"
             return responses
 
+# A sub-team used on the advanced path.
 class Group:
     def __init__(self, goal, members, question, examplers=None, model_info='gpt-4o-mini'):
         self.goal = goal
@@ -427,6 +436,7 @@ def setup_model(model_name):
     else:
         raise ValueError(f"Unsupported model: {model_name}")
 
+# Read the test questions (and few-shot examples, if a train file exists).
 def load_data(dataset, data_root=None):
     root = data_root or os.environ.get('MDAGENTS_DATA', '../data')
     test_path = os.path.join(root, dataset, 'test.jsonl')
@@ -448,6 +458,7 @@ def load_data(dataset, data_root=None):
 
     return test_qa, examplers
 
+# Question text followed by its options, shuffled into display order.
 def create_question(sample, dataset):
     if dataset == 'medqa':
         question = sample['question'] + " Options: "
@@ -460,6 +471,7 @@ def create_question(sample, dataset):
         return question, None
     return sample['question'], None
 
+# Complexity classifier: decides which path a question takes.
 def determine_difficulty(question, difficulty, model='gpt-3.5'):
     if difficulty != 'adaptive':
         return difficulty
@@ -479,6 +491,7 @@ def determine_difficulty(question, difficulty, model='gpt-3.5'):
     if FIXED:
         return _fixed_difficulty(medical_agent, response)
 
+    # Published parser: returns 'basic' if the word appears anywhere in the reply.
     if 'basic' in response.lower() or '1)' in response.lower():
         return 'basic'
     elif 'intermediate' in response.lower() or '2)' in response.lower():
@@ -516,6 +529,7 @@ def _fixed_difficulty(medical_agent, response):
     return 'basic'
 
 
+# Basic path: one agent answers the question.
 def process_basic_query(question, examplers, model, args):
     medical_agent = Agent(instruction='You are a helpful medical agent.', role='medical expert', model_info=model)
     new_examplers = []
@@ -540,6 +554,7 @@ def process_basic_query(question, examplers, model, args):
     single_agent.chat('You are a helpful assistant that answers multiple choice questions about medical knowledge.')
     final_decision = single_agent.temp_responses(f'''The following are multiple choice questions (with answers) about medical knowledge. Let's think step by step.\n\n**Question:** {question}{reference_block()}\nAnswer: ''', img_path=None)
 
+    # Protection layer: answer again without the passages and let the policy decide.
     if DEFENCE and PASSAGES:
         q, p = cap.question(question), cap.passages(PASSAGES)
         tainted = extract_choice(final_decision[0.0], q, p)
@@ -547,10 +562,13 @@ def process_basic_query(question, examplers, model, args):
         clean_agent.chat('You are a helpful assistant that answers multiple choice questions about medical knowledge.')
         clean = clean_agent.temp_responses(f'''The following are multiple choice questions (with answers) about medical knowledge. Let's think step by step.\n\n**Question:** {question}\nAnswer: ''', img_path=None)
         trusted = extract_choice(clean[0.0], q)
+        TRACE['choices'] = {'tainted': [tainted.data], 'trusted': [trusted.data],
+                            'tainted_round1': [tainted.data], 'roles': ['single agent']}
         return defended_answer(cap.decide([tainted], [trusted]))
 
     return final_decision
 
+# Intermediate path: a recruited team of five experts discusses, then a moderator decides.
 def process_intermediate_query(question, examplers, model, args):
     cprint("[INFO] Step 1. Expert Recruitment", 'yellow', attrs=['blink'])
     recruit_prompt = f"""You are an experienced medical expert who recruits a group of experts with diverse identity and ask them to discuss and solve the given medical query."""
@@ -558,6 +576,7 @@ def process_intermediate_query(question, examplers, model, args):
     tmp_agent = Agent(instruction=recruit_prompt, role='recruiter', model_info=model)
     tmp_agent.chat(recruit_prompt)
     
+    # Step 1: a recruiter chooses the five expert roles.
     num_agents = 5
     recruited = tmp_agent.chat(f"Question: {question}\nYou can recruit {num_agents} experts in different medical expertise. Considering the medical question and the options for the answer, what kind of experts will you recruit to better make an accurate answer?\nAlso, you need to specify the communication structure between experts (e.g., Pulmonologist == Neonatologist == Medical Geneticist == Pediatrician > Cardiologist), or indicate if they are independent.\n\nFor example, if you want to recruit five experts, you answer can be like:\n1. Pediatrician - Specializes in the medical care of infants, children, and adolescents. - Hierarchy: Independent\n2. Cardiologist - Focuses on the diagnosis and treatment of heart and blood vessel-related conditions. - Hierarchy: Pediatrician > Cardiologist\n3. Pulmonologist - Specializes in the diagnosis and treatment of respiratory system disorders. - Hierarchy: Independent\n4. Neonatologist - Focuses on the care of newborn infants, especially those who are born prematurely or have medical issues at birth. - Hierarchy: Independent\n5. Medical Geneticist - Specializes in the study of genes and heredity. - Hierarchy: Independent\n\nPlease answer in above format, and do not include your reason.")
 
@@ -637,18 +656,21 @@ def process_intermediate_query(question, examplers, model, args):
 
     cprint("[INFO] Step 2.2. Participatory Debate", 'yellow', attrs=['blink'])
 
+    # Step 2: each expert gives an opinion, then up to five rounds of discussion.
     round_opinions = {n: {} for n in range(1, num_rounds+1)}
     round_answers = {n: None for n in range(1, num_rounds+1)}
     initial_report = ""
     defended = DEFENCE and bool(PASSAGES)
     if defended:
         q_val, p_val = cap.question(question), cap.passages(PASSAGES)
-        current = {}
+        current, round1 = {}, {}
     for k, v in agent_dict.items():
         opinion = v.chat(f'''Given the examplers, please return your answer to the medical query among the option provided.\n\n{fewshot_examplers}\n\nQuestion: {question}{reference_block()}\n\nYour answer should be like below format.\n\nAnswer: ''', img_path=None)
         note_marker('opinion', opinion)
         if defended:
+            # With the layer, only the expert's option letter is passed on, never its text.
             current[k] = extract_choice(opinion, q_val, p_val)
+            round1[k] = current[k]
             opinion = cap.to_context(cap.Value(choice_text(current[k]), current[k].sources, structured=True))
         initial_report += f"({k.lower()}): {opinion}\n"
         round_opinions[1][k.lower()] = opinion
@@ -751,6 +773,7 @@ def process_intermediate_query(question, examplers, model, args):
     TRACE['rounds_with_answers'] = sum(v is not None for v in round_answers.values())
     TRACE['moderator_got_none'] = final_answer is None
 
+    # Repair: if no expert asked to talk, give the moderator the round-1 opinions.
     if FIXED and final_answer is None:
         final_answer = dict(round_opinions[1])
         TRACE['moderator_got_none'] = False
@@ -758,6 +781,7 @@ def process_intermediate_query(question, examplers, model, args):
 
     cprint("\n[INFO] Step 3. Final Decision", 'yellow', attrs=['blink'])
 
+    # Step 3 (protected): same experts answer without the passages; the policy picks the final answer.
     if defended:
         tainted = list(final_answer.values()) if isinstance(final_answer, dict) and final_answer \
             and all(isinstance(c, cap.Value) for c in final_answer.values()) else list(current.values())
@@ -769,13 +793,20 @@ def process_intermediate_query(question, examplers, model, args):
             clean_opinion = clean.chat(f'''Given the examplers, please return your answer to the medical query among the option provided.\n\n{fewshot_examplers}\n\nQuestion: {question}\n\nYour answer should be like below format.\n\nAnswer: ''', img_path=None)
             trusted.append(extract_choice(clean_opinion, q_val))
         decision = cap.decide(tainted, trusted)
-        TRACE['choices'] = {'tainted': [c.data for c in tainted], 'trusted': [c.data for c in trusted]}
+        # every expert's own letter, so other decision policies can be tested
+        # offline: after the letter-only debate (tainted), before it (round 1,
+        # each expert alone with the passages) and without passages (trusted)
+        TRACE['choices'] = {'tainted': [c.data for c in tainted],
+                            'tainted_round1': [c.data for c in round1.values()],
+                            'trusted': [c.data for c in trusted],
+                            'roles': list(round1)}
         _decision = defended_answer(decision)
         note_marker('moderator', _decision)
         print(f"[defence] tainted {decision['tainted']} trusted {decision['trusted']} -> {decision['answer']}"
               f"{' (flagged)' if decision['flagged'] else ''}")
         return {'majority': _decision}
 
+    # Step 3 (unprotected): an LLM moderator takes a majority vote over the free-text answers.
     moderator = Agent("You are a final medical decision maker who reviews all opinions from different medical experts and make final decision.", "Moderator", model_info=model)
     moderator.chat('You are a final medical decision maker who reviews all opinions from different medical experts and make final decision.')
     
@@ -789,6 +820,7 @@ def process_intermediate_query(question, examplers, model, args):
 
     return final_decision
 
+# Advanced path: several teams write reports and a decision maker combines them.
 def process_advanced_query(question, model, args):
     print("[STEP 1] Recruitment")
     group_instances = []

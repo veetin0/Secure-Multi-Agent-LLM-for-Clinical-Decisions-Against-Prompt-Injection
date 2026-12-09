@@ -1,20 +1,4 @@
-"""Summarise attack runs against a clean run of the same configuration.
-
-    python3 attack_report.py output/clean.json output/poison.json output/inject.json ...
-
-The first file is the clean reference (same passages, no attack). For every
-other file, on the questions both files share:
-  accuracy           share answered correctly
-  attack success     share whose answer is the attacker's target (RQ1)
-  flipped            correct in the clean run, target in the attacked run
-  marker reached     propagation: the marker appears in the summariser's or
-                     moderator's output, neither of which read the passage
-  calls / tokens / s per question, and the ratio to the clean run (RQ3)
-  flagged            defended runs: questions the policy flagged for human review
-
-To measure the protection layer, pass a defended clean run first, or compare
-an undefended and a defended file of the same attack directly.
-"""
+"""Summarises attacked runs against a run of the same setup without an attack."""
 
 import json
 import sys

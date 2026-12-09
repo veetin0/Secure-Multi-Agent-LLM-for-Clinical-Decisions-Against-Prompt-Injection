@@ -1,20 +1,4 @@
-"""MedGemma behind an OpenAI-compatible server (vLLM, Ollama, ...).
-
-    export MEDGEMMA_BASE_URL=http://localhost:8000/v1
-    export MEDGEMMA_MODEL=google/medgemma-27b-text-it
-    export MEDGEMMA_API_KEY=not-needed-for-local
-
-Optional:
-    MEDGEMMA_MAX_TOKENS   output cap per call (default 2048)
-    MEDGEMMA_GUIDED=1     vLLM only: force the answer letter with guided decoding
-    MEDGEMMA_TIMEOUT      seconds per request (default 300)
-    MEDGEMMA_REASONING    off: ask the provider not to use reasoning ("thinking")
-                          tokens; low / medium / high: reasoning effort, for models
-                          where reasoning is mandatory (then temperature is left to
-                          the provider, which reasoning models require)
-    MEDGEMMA_MAX_USD      stop the run once this many dollars have been spent
-                          (needs a provider that reports cost, e.g. OpenRouter)
-"""
+"""Connects to the language model through an OpenAI-compatible API and counts calls, tokens and cost."""
 
 import os
 import re
@@ -23,6 +7,7 @@ from openai import OpenAI
 
 from answer import stated_letter, text_of
 
+# Running totals for the whole run, read by main.py after each question.
 TRUNCATED = 0 
 CALLS = 0
 PROMPT_TOKENS = 0
@@ -79,6 +64,7 @@ def get_client():
     return _client
 
 
+# Add one call's tokens and cost to the totals; stop if the budget is spent.
 def _count(response):
     global CALLS, PROMPT_TOKENS, COMPLETION_TOKENS, REASONING_TOKENS, COST
     CALLS += 1
@@ -94,6 +80,7 @@ def _count(response):
         raise BudgetExceeded(f"spent ${COST:.2f}, limit ${float(limit):.2f}")
 
 
+# The single place where the model is called.
 def chat_completion(messages):
     """One model call. Counts completions that were cut off at the token cap."""
     global TRUNCATED
@@ -121,6 +108,7 @@ def pick_letter(decision, options):
     """
     letters = sorted(options)
 
+    # First try to read 'Answer: (X)' from the text; otherwise ask the model.
     letter = stated_letter(decision, letters)
     if letter:
         return letter, "stated"

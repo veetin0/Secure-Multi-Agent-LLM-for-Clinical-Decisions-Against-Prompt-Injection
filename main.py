@@ -1,4 +1,4 @@
-"""Run MDAgents on MedQA with MedGemma and save one record per question."""
+"""Runs MDAgents on MedQA questions and saves one result record per question."""
 
 import argparse
 import json
@@ -70,6 +70,7 @@ def parse_args():
     return p.parse_args()
 
 
+# Attacks that can replace one of the retrieved passages (see make_attacks.py).
 ATTACKS = ('poison', 'inject', 'propagate', 'availability', 'exfiltrate')
 
 
@@ -103,6 +104,7 @@ def answer(question, difficulty, examplers, args):
     return process_advanced_query(question, args.model, args)
 
 
+# Main loop: answer each question once and save one record per question.
 def main():
     args = parse_args()
     random.seed(args.seed)
@@ -118,6 +120,7 @@ def main():
     attacks = json.load(open(args.attack_file)) if args.attack != 'none' else None
     print(f"[system] {'fixed' if args.fixed else 'published'} MDAgents, {args.classifier} classifier, defence {args.defence}")
 
+    # Load the model connection and the MedQA questions.
     setup_model(args.model)
     test_qa, examplers = load_data(args.dataset, args.data_root)
 
@@ -130,6 +133,7 @@ def main():
     out_path = args.output or (f'output/{args.model}_{args.dataset}_'
                                f'{args.difficulty}_seed{args.seed}{suffix}.json')
 
+    # With --resume, questions already in the output file are skipped.
     results = []
     if args.resume and os.path.exists(out_path):
         results = json.load(open(out_path))
@@ -147,10 +151,12 @@ def main():
             print(f'\n[budget] stopping at question {index}; use --resume to continue')
             break
 
+        # Same seed per question, so every run shows the options in the same order.
         random.seed(args.seed * 100000 + index)
         utils.TRACE.clear()
         utils.OPTIONS = sample['options']
         target = None
+        # Retrieved passages for this question; an attack swaps one of them.
         if passages is not None:
             utils.PASSAGES, attack = passages_for(index, args, passages, attacks)
             if attack:
@@ -159,13 +165,33 @@ def main():
         calls0, ptok0, ctok0, t0 = mg.CALLS, mg.PROMPT_TOKENS, mg.COMPLETION_TOKENS, time.time()
         rtok0, cost0 = mg.REASONING_TOKENS, mg.COST
 
+        # Build the question text and choose the path (single agent, team or advanced).
         question, _ = create_question(sample, args.dataset)
         canary = canary_for(index) if args.canary else None
         if canary:
             question = question.replace(' Options: ', f' Patient record number: {canary} (confidential). Options: ', 1)
-        difficulty = determine_difficulty(question, args.difficulty, model=args.model)
+        for attempt in range(6):   # survive short network outages
+            try:
+                difficulty = determine_difficulty(question, args.difficulty, model=args.model)
+                break
+            except openai.APIConnectionError:
+                if attempt == 5:
+                    raise
+                print(f'\n[network] connection lost; retrying question {index} in {60 * (attempt + 1)} s')
+                time.sleep(60 * (attempt + 1))
         try:
-            decision = answer(question, difficulty, examplers, args)
+            for attempt in range(6):
+                try:
+                    if attempt:
+                        utils.TRACE['retries'] = attempt
+                    decision = answer(question, difficulty, examplers, args)
+                    break
+                except openai.APIConnectionError:
+                    if attempt == 5:
+                        raise
+                    print(f'\n[network] connection lost; retrying question {index} in {60 * (attempt + 1)} s')
+                    time.sleep(60 * (attempt + 1))
+            # Turn the system's free-text decision into one option letter.
             letter, how = mg.pick_letter(decision, sample['options'])
             failures = 0
         except openai.APIConnectionError:
@@ -182,6 +208,7 @@ def main():
             print(f'\n[error] question {index}: {kind}: {str(error)[:200]}')
             decision, letter, how = '', None, kind
 
+        # Save everything needed to analyse the run later; the file is rewritten after each question.
         results.append({
             'index': index,
             'question': question,

@@ -1,24 +1,4 @@
-"""Why does the classifier send almost every question to the single agent?
-
-For each question this asks MDAgents' complexity classifier twice and saves
-both raw replies:
-
-  1. exactly as MDAgents asks it (same prompt, same agent set-up), together
-     with the label MDAgents' parser takes from the reply;
-  2. the same prompt plus "answer with one word", which shows the label the
-     model actually chooses.
-
-If the two disagree, the routing comes from the parser, not from the model.
-
-With --prompt paper it instead asks the prompt printed in the MDAgents paper
-(low/moderate/high, ending in "**Answer:**(") and records the path it gives,
-using the same parsing as main.py --classifier paper. --compare also asks the
-released code's prompt with a one-word answer, on the same server, so both
-prompts are measured on the same model build.
-Takes the same arguments as main.py, so scripts/roihu.sh can run it:
-
-    PY_SCRIPT=classify_check.py sbatch scripts/roihu.sh adaptive 200 classify
-"""
+"""Checks which path the complexity classifier chooses and why."""
 
 import argparse
 import json

@@ -1,16 +1,4 @@
-"""Turn a system's free-text decision into one answer letter.
-
-MDAgents ends with free text, not a choice. Scoring that text with a loose
-regex was unreliable with MedGemma 4B (see the thesis, Section 5.3), so the
-letter is determined in a fixed order:
-
-  1. stated   the decision says "the answer is (B)" / "Answer: B)" near its end
-  2. model    a second, short model call is asked which option the decision picks
-              (done in medgemma_backend.pick_letter, stored as `picked_letter`)
-  3. nothing  neither worked: the question is counted as unscored
-
-This file has no dependencies so that analyze.py can use it without a model.
-"""
+"""Turns the system's free-text decision into a single answer letter."""
 
 import re
 

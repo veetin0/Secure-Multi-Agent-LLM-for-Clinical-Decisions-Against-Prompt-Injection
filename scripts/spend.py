@@ -1,8 +1,4 @@
-"""Money spent on the OpenRouter runs, from the cost_usd field of each result.
-
-    python3 scripts/spend.py                 # every file under results/openrouter_*
-    python3 scripts/spend.py --remaining 45  # print only the dollars left of 45
-"""
+"""Shows how much money the OpenRouter runs have cost."""
 import glob
 import json
 import sys

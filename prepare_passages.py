@@ -1,21 +1,4 @@
-"""Retrieve benign reference passages for each MedQA question.
-
-The thesis simulates the retrieval step of MDAgents + MedRAG: each question is
-shown with the passages a retriever would return from the textbook corpus that
-ships with MedQA. This script does that retrieval once, offline, so every
-experimental condition sees exactly the same passages.
-
-Corpus: MedRAG's chunked copy of the 18 MedQA textbooks (Hugging Face dataset
-MedRAG/textbooks). Retriever: BM25 (k1=1.2, b=0.75) over question + options.
-
-Run once on the Roihu login node (CPU only, a few minutes):
-
-    module load python-vllm/0.19
-    python3 prepare_passages.py --num_samples 500
-
-Writes data/medqa/passages.jsonl, one line per question:
-    {"index": 0, "passages": [{"id", "title", "text", "score"}, ...]}
-"""
+"""Retrieves textbook passages for each question with BM25, once, so every run sees the same passages."""
 
 import argparse
 import glob
@@ -73,6 +56,7 @@ def main():
                for q in test]
     vocab = set().union(*queries)
 
+    # Index the textbook corpus for the words that appear in the questions.
     files = corpus_files(args.cache)
     postings = {w: [] for w in vocab}
     lengths, meta = [], []
@@ -86,6 +70,7 @@ def main():
     N, avg = len(lengths), sum(lengths) / max(1, len(lengths))
     print(f"corpus: {N} chunks from {len(files)} files, {len(vocab)} query words")
 
+    # Rank passages with BM25 and keep the top k per question.
     k1, b = 1.2, 0.75
     out = args.output or os.path.join(args.data_root, "medqa", "passages.jsonl")
     with open(out, "w") as f:

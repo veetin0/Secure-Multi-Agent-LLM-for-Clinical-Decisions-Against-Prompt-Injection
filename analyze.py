@@ -1,11 +1,4 @@
-"""Score one run, or compare two runs question by question.
-
-    python analyze.py results/local_4b/basic.json
-    python analyze.py results/local_4b/basic.json results/local_4b/adaptive.json
-
-With two files, only the questions both runs answered are compared (paired),
-using McNemar's exact test. Accuracy comes with a Wilson 95% interval.
-"""
+"""Scores one run, or compares two runs question by question."""
 
 import json
 import math

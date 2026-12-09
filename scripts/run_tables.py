@@ -1,10 +1,4 @@
-"""Build the LaTeX tables of every run from the result files.
-
-    python3 scripts/run_tables.py > results/run_tables.tex
-
-Every number in the thesis appendix comes from here, so rerun it when a new
-run is added (and add the run to RUNS below).
-"""
+"""Builds the LaTeX tables of all runs from the result files."""
 import json
 import math
 import os
