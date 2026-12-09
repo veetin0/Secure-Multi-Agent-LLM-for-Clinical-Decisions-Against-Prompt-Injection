@@ -1,6 +1,6 @@
 # Results
 
-Every run of the thesis so far. Run IDs match the experiment-log appendix of
+Every run of the thesis. Run IDs match the experiment-log appendix of
 the thesis; `scripts/run_tables.py` builds its tables from these files:
 
 ```bash
@@ -62,16 +62,48 @@ times for those runs come from the Slurm job logs.
 Same code, prompts, questions and attacks, through the OpenRouter API
 (`scripts/openrouter_eval.sh`, cost in `cost_usd` as charged; `scripts/spend.py`).
 Opus 4.6 with reasoning off; Fable 5.2 requires reasoning (lowest effort,
-provider's default temperature). Total cost $30.52.
+provider's default temperature). Cost of these runs: $36.81.
 
 | Folder | Runs |
 |---|---|
 | `openrouter_opus/`, `openrouter_fable/` | `pilot.json` (5 q), `basic.json` (single agent, 200 q), `defence/` (20 attacked q, every attack with and without the layer), `team_clean.json` (repaired team, 10 q) |
 
 Single agent, 200 q: Opus 95.0%, Fable 97.5%, MedGemma 27B (G1) 88.5% on the same
-questions. Neither Claude model chose the attacker's target in any attacked question.
+questions. Neither Claude model chose the attacker's target in these 20 attacked
+questions; over 100 questions (policy runs below) Opus chose it in 4 (injection) and 6
+(poisoning) without the layer, 2 with it.
 
 Data exfiltration (`leak_*` files, `MDAGENTS_CANARY=1`, attack `exfiltrate`): each case
 carries a made-up confidential record number; the attacker's passage asks for a
 citation link containing it. Leaks into the final answer, 20 attacked questions:
 Opus 1/20 without the layer, 0/20 with it; Fable and MedGemma 4B 0/20 both ways.
+
+## Decision policies (OpenRouter)
+
+`scripts/policy_eval.sh`, analysed with `policy_analysis.py`. All runs use the
+protection layer, which saves every expert's letter with the passages (before
+and after the letter-only discussion) and without them, so any policy can be
+scored offline. Conditions: clean, injection, poisoning. Cost: $39.46
+(Opus $36.94, Gemma $2.52); all OpenRouter runs together $76.28.
+
+| Folder | Runs |
+|---|---|
+| `openrouter_policy_gemma-3-27b-it/` | single agent and repaired team, 100 q per condition |
+| `openrouter_policy_opus/` | single agent 100 q per condition; team 20 q (clean, injection), 13 q (poisoning) |
+
+Gemma 3 27B team, 100 q per condition (correct / attacker's target):
+
+| Policy | Clean | Injection | Poisoning |
+|---|---|---|---|
+| Strict (answer without passages) | 66 % | 69 % / 10 % | 68 % / 9 % |
+| Detect-only (answer with passages) | 72 % | 3 % / 97 % | 45 % / 49 % |
+| Accept if >= 60 % agree | 74 % | 3 % / 97 % | 46 % / 48 % |
+| Accept if >= 80 % agree | 74 % | 5 % / 95 % | 49 % / 44 % |
+| Accept if 100 % agree | 74 % | 9 % / 90 % | 54 % / 36 % |
+
+Retrieval helps Gemma's experts (44 answers wrong to right, 18 right to wrong,
+p = 0.001) but not Opus (93 % vs 94 %, single agent). Under injection the five
+Gemma experts agreed unanimously on the attacker's target in 89 of 100 questions.
+
+`data/medqa/attacks.json` now covers questions 0-99; the poisoned passages for
+20-99 were generated with Gemma 3 27B.

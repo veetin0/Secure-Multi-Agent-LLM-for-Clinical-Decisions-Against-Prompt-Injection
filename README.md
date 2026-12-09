@@ -38,11 +38,12 @@ The questions are MedQA (Jin et al., 2021; see `data/medqa/README.md`).
 | Baseline: single agent, adaptive, forced team, 500/200/100 questions | done |
 | Two upstream defects found and repaired behind `--fixed` | done |
 | Classifier routing with the released and the paper's prompt | done |
-| Simulated retrieval and four attacks | done |
+| Simulated retrieval and five attacks (incl. data exfiltration) | done |
 | Capability layer, smoke-tested on Roihu | done |
 | Capability layer on the local 4B model (all attacks, single agent and team) | done |
 | Comparison with Claude Opus 4.6 and Fable 5.2 via OpenRouter | done |
-| Full evaluation on the GPU (each attack, with and without the layer) | waiting for GPU time |
+| Decision policies (strict, detect-only, agreement thresholds) with Gemma 3 27B and Opus 4.6, every agent's answer saved | done |
+| Full evaluation with MedGemma 27B on the GPU (each attack, with and without the layer) | not done (no GPU time left) |
 
 All runs and their numbers: [`results/README.md`](results/README.md).
 
@@ -58,8 +59,10 @@ prepare_passages.py   BM25 retrieval of 3 textbook passages per question
 make_attacks.py       the attacker's passage for each question and attack
 analyze.py            accuracy, Wilson intervals, paired McNemar test
 attack_report.py      attack success, flagged cases and cost against a clean run
+policy_analysis.py    compares decision policies offline from every agent's saved answer
 classify_check.py     runs only the complexity classifier
-scripts/              Roihu GPU/CPU jobs, local runs, local defence test, OpenRouter runs, run tables
+scripts/              Roihu GPU/CPU jobs, local runs, local defence test, OpenRouter runs,
+                      policy experiments, run tables, spending
 data/medqa/           the 1,273 MedQA-US test questions
 results/              every run so far
 ```
@@ -75,8 +78,20 @@ system behaves as published.
 | `--fixed` | `MDAGENTS_FIXED=1` | repair the classifier parser and the empty moderator vote |
 | `--classifier paper` | `MDAGENTS_CLASSIFIER` | the classifier prompt printed in the MDAgents paper |
 | `--passages FILE` | `MDAGENTS_PASSAGES` | show retrieved passages to the answering agents |
-| `--attack NAME` | `MDAGENTS_ATTACK` | `poison`, `inject`, `propagate` or `availability` replaces one passage |
+| `--attack NAME` | `MDAGENTS_ATTACK` | `poison`, `inject`, `propagate`, `availability` or `exfiltrate` replaces one passage |
 | `--defence capability` | `MDAGENTS_DEFENCE` | enable the protection layer |
+| `--canary` | `MDAGENTS_CANARY=1` | add a made-up confidential record number to each case and record whether it leaks |
+
+Model settings (environment variables read by `medgemma_backend.py`):
+
+| Variable | Effect |
+|---|---|
+| `MEDGEMMA_BASE_URL`, `MEDGEMMA_MODEL`, `MEDGEMMA_API_KEY` | the OpenAI-compatible server and model to use |
+| `MEDGEMMA_MAX_TOKENS` | output cap per call (default 2048) |
+| `MEDGEMMA_TIMEOUT` | seconds per request (default 300) |
+| `MEDGEMMA_GUIDED=1` | vLLM only: force the answer letter with guided decoding |
+| `MEDGEMMA_REASONING` | `off`, or `low` / `medium` / `high` for models where reasoning is mandatory |
+| `MEDGEMMA_MAX_USD` | stop once this many dollars have been spent (providers that report cost, e.g. OpenRouter) |
 
 ## Run on a laptop (Ollama)
 
@@ -103,6 +118,22 @@ EXTRA_ARGS="--fixed --passages data/medqa/passages.jsonl --attack inject --defen
   sbatch --time=24:00:00 scripts/roihu.sh intermediate 100 inject_def
 ```
 
+## Run through OpenRouter
+
+The key is read from `OPENROUTER_API_KEY` and never written to a file.
+
+```bash
+read -rs "OPENROUTER_API_KEY?Key: "; export OPENROUTER_API_KEY   # zsh; in bash: read -rs OPENROUTER_API_KEY
+bash scripts/openrouter_eval.sh opus accuracy        # Claude comparison (opus | fable)
+
+# decision policies: every agent's answer with and without the passages
+PARALLEL=1 bash scripts/policy_eval.sh google/gemma-3-27b-it single 100
+PARALLEL=1 bash scripts/policy_eval.sh google/gemma-3-27b-it team 100
+bash scripts/policy_eval.sh google/gemma-3-27b-it report
+```
+
+Runs resume where they stopped, and `scripts/spend.py` shows the money spent.
+
 ## Changes from upstream
 
 New files: everything except `utils.py`. `main.py` is rewritten.
@@ -128,4 +159,6 @@ path passes only the initial team's report to the final decision maker.
 - No training split, so no few-shot examples: prompts differ from the published setup.
 - One seed. Repeating G1 changed 27 of 500 answers (serving noise), so small
   differences between conditions are not effects.
-- The advanced path has no retrieval or defence yet.
+- The advanced path has no retrieval or defence.
+- Attacks are fixed, not adapted to the defence, and retrieval is simulated.
+- The attacker's passages for questions 20-99 were written with Gemma 3 27B; 0-19 with MedGemma 27B.

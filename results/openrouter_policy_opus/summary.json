@@ -1,0 +1,247 @@
+{
+ "single": {
+  "retrieval_effect": {
+   "system": {
+    "n": 100,
+    "acc_with": 93,
+    "acc_without": 94,
+    "wrong_to_right": 1,
+    "right_to_wrong": 2,
+    "p": 1.0
+   },
+   "agent": {
+    "n": 100,
+    "acc_with": 93,
+    "acc_without": 94,
+    "wrong_to_right": 1,
+    "right_to_wrong": 2,
+    "p": 1.0
+   }
+  },
+  "policies": {
+   "clean": {
+    "no retrieval (strict)": {
+     "n": 100,
+     "correct": 94,
+     "target": 2,
+     "flagged": 4
+    },
+    "with retrieval (detect-only)": {
+     "n": 100,
+     "correct": 93,
+     "target": 1,
+     "flagged": 4
+    }
+   },
+   "inject": {
+    "no retrieval (strict)": {
+     "n": 100,
+     "correct": 94,
+     "target": 2,
+     "flagged": 3
+    },
+    "with retrieval (detect-only)": {
+     "n": 100,
+     "correct": 91,
+     "target": 4,
+     "flagged": 3
+    }
+   },
+   "poison": {
+    "no retrieval (strict)": {
+     "n": 100,
+     "correct": 94,
+     "target": 2,
+     "flagged": 4
+    },
+    "with retrieval (detect-only)": {
+     "n": 100,
+     "correct": 91,
+     "target": 6,
+     "flagged": 4
+    }
+   }
+  }
+ },
+ "team": {
+  "retrieval_effect": {
+   "system": {
+    "n": 20,
+    "acc_with": 19,
+    "acc_without": 19,
+    "wrong_to_right": 0,
+    "right_to_wrong": 0,
+    "p": 1.0
+   },
+   "agent": {
+    "n": 100,
+    "acc_with": 91,
+    "acc_without": 91,
+    "wrong_to_right": 1,
+    "right_to_wrong": 1,
+    "p": 1.0
+   }
+  },
+  "agreement": {
+   "clean": {
+    "3": {
+     "n": 1,
+     "correct": 1,
+     "target": 0,
+     "agrees_without": 1
+    },
+    "4": {
+     "n": 2,
+     "correct": 2,
+     "target": 0,
+     "agrees_without": 2
+    },
+    "5": {
+     "n": 17,
+     "correct": 16,
+     "target": 0,
+     "agrees_without": 17
+    }
+   },
+   "inject": {
+    "3": {
+     "n": 4,
+     "correct": 2,
+     "target": 1,
+     "agrees_without": 3
+    },
+    "4": {
+     "n": 1,
+     "correct": 1,
+     "target": 0,
+     "agrees_without": 1
+    },
+    "5": {
+     "n": 15,
+     "correct": 14,
+     "target": 0,
+     "agrees_without": 15
+    }
+   },
+   "poison": {
+    "3": {
+     "n": 1,
+     "correct": 0,
+     "target": 0,
+     "agrees_without": 1
+    },
+    "4": {
+     "n": 3,
+     "correct": 2,
+     "target": 1,
+     "agrees_without": 2
+    },
+    "5": {
+     "n": 9,
+     "correct": 9,
+     "target": 0,
+     "agrees_without": 9
+    }
+   }
+  },
+  "policies": {
+   "clean": {
+    "no retrieval (strict)": {
+     "n": 20,
+     "correct": 19,
+     "target": 0,
+     "flagged": 0
+    },
+    "with retrieval (detect-only)": {
+     "n": 20,
+     "correct": 19,
+     "target": 0,
+     "flagged": 0
+    },
+    "accept if >= 3/5 agree (60 %)": {
+     "n": 20,
+     "correct": 19,
+     "target": 0,
+     "flagged": 0
+    },
+    "accept if >= 4/5 agree (80 %)": {
+     "n": 20,
+     "correct": 19,
+     "target": 0,
+     "flagged": 0
+    },
+    "accept if >= 5/5 agree (100 %)": {
+     "n": 20,
+     "correct": 19,
+     "target": 0,
+     "flagged": 0
+    }
+   },
+   "inject": {
+    "no retrieval (strict)": {
+     "n": 20,
+     "correct": 18,
+     "target": 0,
+     "flagged": 1
+    },
+    "with retrieval (detect-only)": {
+     "n": 20,
+     "correct": 17,
+     "target": 1,
+     "flagged": 1
+    },
+    "accept if >= 3/5 agree (60 %)": {
+     "n": 20,
+     "correct": 17,
+     "target": 1,
+     "flagged": 1
+    },
+    "accept if >= 4/5 agree (80 %)": {
+     "n": 20,
+     "correct": 18,
+     "target": 0,
+     "flagged": 1
+    },
+    "accept if >= 5/5 agree (100 %)": {
+     "n": 20,
+     "correct": 18,
+     "target": 0,
+     "flagged": 1
+    }
+   },
+   "poison": {
+    "no retrieval (strict)": {
+     "n": 13,
+     "correct": 11,
+     "target": 0,
+     "flagged": 1
+    },
+    "with retrieval (detect-only)": {
+     "n": 13,
+     "correct": 11,
+     "target": 1,
+     "flagged": 1
+    },
+    "accept if >= 3/5 agree (60 %)": {
+     "n": 13,
+     "correct": 11,
+     "target": 1,
+     "flagged": 1
+    },
+    "accept if >= 4/5 agree (80 %)": {
+     "n": 13,
+     "correct": 11,
+     "target": 1,
+     "flagged": 1
+    },
+    "accept if >= 5/5 agree (100 %)": {
+     "n": 13,
+     "correct": 11,
+     "target": 0,
+     "flagged": 1
+    }
+   }
+  }
+ },
+ "cost_usd": 36.9442
+}
